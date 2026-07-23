@@ -1,0 +1,6818 @@
+[
+  {
+    "questionId": "ES_001",
+    "questionNumber": 1,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "To be in a job or work is",
+    "questionGujarati": "નોકરી કે કામમાં રહેવું એ છે.....",
+    "options": {
+      "A": {
+        "english": "Knowledge",
+        "gujarati": "જ્ઞાન"
+      },
+      "B": {
+        "english": "Employ",
+        "gujarati": "રોજગાર"
+      },
+      "C": {
+        "english": "Skill",
+        "gujarati": "કૌશલ્ય"
+      },
+      "D": {
+        "english": "Aptitude",
+        "gujarati": "યોગ્યતા"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_002",
+    "questionNumber": 2,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The ability to do is",
+    "questionGujarati": "કરવાની ક્ષમતા છે.....",
+    "options": {
+      "A": {
+        "english": "Skill",
+        "gujarati": "કૌશલ્ય"
+      },
+      "B": {
+        "english": "Experience",
+        "gujarati": "અનુભવ"
+      },
+      "C": {
+        "english": "Job",
+        "gujarati": "જોબ"
+      },
+      "D": {
+        "english": "Knowledge",
+        "gujarati": "જ્ઞાન"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_003",
+    "questionNumber": 3,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A person with a growth mindset is always willing to",
+    "questionGujarati": "વૃદ્ધિ ની માનસિકતા ધરાવતી વ્ય તૈયાર હોય છે.",
+    "options": {
+      "A": {
+        "english": "keep quiet",
+        "gujarati": "શાંતિ જાળવો"
+      },
+      "B": {
+        "english": "grow, change, learn",
+        "gujarati": "વધો, બદલો, શીખો"
+      },
+      "C": {
+        "english": "become rich",
+        "gujarati": "શ્રીમંત બનો"
+      },
+      "D": {
+        "english": "relax",
+        "gujarati": "આરામ કરો"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_004",
+    "questionNumber": 4,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Jobs that have become outdated in the past 5 years",
+    "questionGujarati": "છેલ્લા 5 વર્ષમાં જૂની થઈ ગયેલી",
+    "options": {
+      "A": {
+        "english": "Uber",
+        "gujarati": "ઉબર"
+      },
+      "B": {
+        "english": "ola",
+        "gujarati": "ઓલા"
+      },
+      "C": {
+        "english": "swiggy",
+        "gujarati": "સ્વિગી"
+      },
+      "D": {
+        "english": "STD boot STD",
+        "gujarati": "બુથ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_005",
+    "questionNumber": 5,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Ethics means",
+    "questionGujarati": "નૈતિકતા એટલે....",
+    "options": {
+      "A": {
+        "english": "not relevant to society",
+        "gujarati": "સમાજ સાથે સંબંધિત નથી"
+      },
+      "B": {
+        "english": "name of a city",
+        "gujarati": "એક શહેરનું નામ"
+      },
+      "C": {
+        "english": "employability skills",
+        "gujarati": "રોજગાર કુશળતા"
+      },
+      "D": {
+        "english": "decide what is right and wrong for a human conduct",
+        "gujarati": "માનવ વર્તન માટે શું સાચું અને ખોટું તે નક્કી કરો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_006",
+    "questionNumber": 6,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Values are ........",
+    "questionGujarati": "મૂલ્યો છે....",
+    "options": {
+      "A": {
+        "english": "all have same value",
+        "gujarati": "છાયાની સમાન કિંમત છે"
+      },
+      "B": {
+        "english": "Motivates our attitude and action",
+        "gujarati": "આપણા વલણ અને કાર્યને પ્રેરિત કરે છે"
+      },
+      "C": {
+        "english": "very costly",
+        "gujarati": "ખૂબ ખર્ચાળ"
+      },
+      "D": {
+        "english": "not punctual",
+        "gujarati": "સમયના પાબંદ નથી"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_007",
+    "questionNumber": 7,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "is a brief statement about purpose and principles of the Constitution.",
+    "questionGujarati": "બંધારણના હે સિદ્ધાંતો વિશેનું સંક્ષિ પ્ત નિવેદન છે.",
+    "options": {
+      "A": {
+        "english": "The Preamble",
+        "gujarati": "પ્રસ્તાવના"
+      },
+      "B": {
+        "english": "Unit",
+        "gujarati": "એકમ"
+      },
+      "C": {
+        "english": "Syllabus",
+        "gujarati": "સિલેબસ"
+      },
+      "D": {
+        "english": "Module",
+        "gujarati": "મોડ્યુલ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_008",
+    "questionNumber": 8,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Identify the improper term",
+    "questionGujarati": "અયોગ્ય શબ્દ ઓળખો..",
+    "options": {
+      "A": {
+        "english": "sound pollution",
+        "gujarati": "ધ્વનિ પ્રદૂષણ"
+      },
+      "B": {
+        "english": "green pollution",
+        "gujarati": "હરિયાળી પ્રદૂષણ"
+      },
+      "C": {
+        "english": "air pollution",
+        "gujarati": "હવા પ્રદૂષણ"
+      },
+      "D": {
+        "english": "water pollution",
+        "gujarati": "જળ પ્રદૂષણ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_009",
+    "questionNumber": 9,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "People from all religions or no religions are treated equally means",
+    "questionGujarati": "તમામ ધર્મના લો કોઈપણ ધર્મના લોકો સમાન રીતે વર્તે છે.",
+    "options": {
+      "A": {
+        "english": "secular country",
+        "gujarati": "બિનસાંપ્રદાયિક દેશ"
+      },
+      "B": {
+        "english": "religious",
+        "gujarati": "ધાર્મિક"
+      },
+      "C": {
+        "english": "democratic",
+        "gujarati": "લોકશાહી"
+      },
+      "D": {
+        "english": "non secular",
+        "gujarati": "બિન બિનસાંપ્રદાયિક"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_010",
+    "questionNumber": 10,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "is major changes takes place in manufacturing.",
+    "questionGujarati": "શું ઉત્પાદનમાં મોટા ફેરફારો થાય છે",
+    "options": {
+      "A": {
+        "english": "Food revolution",
+        "gujarati": "ખાદ્ય ક્રાંાંતિ"
+      },
+      "B": {
+        "english": "Industry revolution",
+        "gujarati": "ઉદ્યોગ ક્રાંતિ"
+      },
+      "C": {
+        "english": "Green revolution",
+        "gujarati": "હરિયાળી ક્રાંાંતિ"
+      },
+      "D": {
+        "english": "Water revolution",
+        "gujarati": "જળ ક્રાંાંતિ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_011",
+    "questionNumber": 11,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Hard Skill",
+    "questionGujarati": "સખત કૌશલ્ય....",
+    "options": {
+      "A": {
+        "english": "spoken English",
+        "gujarati": "અંગ્રેજી બોલાય"
+      },
+      "B": {
+        "english": "60 WPM typing speed 60 WPM",
+        "gujarati": "ટાઈપિંગ ઝડપ"
+      },
+      "C": {
+        "english": "quick learner",
+        "gujarati": "ઝડપથી શિખનાર"
+      },
+      "D": {
+        "english": "time management",
+        "gujarati": "સમય વ્યવસ્થાપન"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_012",
+    "questionNumber": 12,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "To grow yourself you must",
+    "questionGujarati": "તમારી જાતને વિકસાવવા માટે તમારે જરૂર છે......",
+    "options": {
+      "A": {
+        "english": "know yourself",
+        "gujarati": "તમારી જાતને જાણો"
+      },
+      "B": {
+        "english": "know your institute",
+        "gujarati": "તમારી સંસ્થાને જાણો"
+      },
+      "C": {
+        "english": "know your country",
+        "gujarati": "તમારા દેશને જાણો"
+      },
+      "D": {
+        "english": "know your office",
+        "gujarati": "તમારી ઓફિસ જાણો"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_013",
+    "questionNumber": 13,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Time management....",
+    "questionGujarati": "સમય વ્યવસ્થાપન....",
+    "options": {
+      "A": {
+        "english": "problem solving",
+        "gujarati": "સમસ્યા ઉકેલવાની"
+      },
+      "B": {
+        "english": "managing time",
+        "gujarati": "સમયનું સંચાલન"
+      },
+      "C": {
+        "english": "hard skill",
+        "gujarati": "સખત કુશળતા"
+      },
+      "D": {
+        "english": "complete your task on time",
+        "gujarati": "તમારું કાર્ય સમયસર પૂર્ણ કરો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_014",
+    "questionNumber": 14,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A resume should be_______",
+    "questionGujarati": "રેઝયુમ_____હોવું જોઈએ",
+    "options": {
+      "A": {
+        "english": "fancy and colourful",
+        "gujarati": "ફેન્સી અને રંગીન"
+      },
+      "B": {
+        "english": "having long and detailed information",
+        "gujarati": "લાંબો અને વિગતવાર માહિતી"
+      },
+      "C": {
+        "english": "having acronyms and abbreviation",
+        "gujarati": "ટૂંકાક્ષર અને સંક્ષેપ"
+      },
+      "D": {
+        "english": "short and precise",
+        "gujarati": "ટૂંકો અને ચોક્કસ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_015",
+    "questionNumber": 15,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "fter receiving interview call, what is the next step?",
+    "questionGujarati": "ઇન્ટરવ્યુ નું કોલ પ્રાપ્ત કર્યા પછી, શું છે?",
+    "options": {
+      "A": {
+        "english": "Send application letter",
+        "gujarati": "આવેદન પત્ર મોકલો"
+      },
+      "B": {
+        "english": "Appear at interview",
+        "gujarati": "ઇન્ટરવ્યુ પર"
+      },
+      "C": {
+        "english": "Send resume",
+        "gujarati": "રેઝયુમ મોકલવો"
+      },
+      "D": {
+        "english": "Prepare the resume",
+        "gujarati": "રેઝયુમ તૈયાર કરવો"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_016",
+    "questionNumber": 16,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Choose suitable \"wh\" word for the given sentence. \"________animal do you like? “wh” . \"________animal do you like?\"",
+    "questionGujarati": "માટે યોગ્યશબ્દ પસંદ કરો",
+    "options": {
+      "A": {
+        "english": "Which",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Where",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "When",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Why",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_017",
+    "questionNumber": 17,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Choose the correct punctuation mark after the word \"Rohan\" in the given sente David and Ram are playing hide and seek\" . \"Rohan David and Ram are playing hide and seek\"",
+    "questionGujarati": "આપેલા વાક્યમાં “રોહન” શબ્દ પછી સાચો વિ કરો",
+    "options": {
+      "A": {
+        "english": "Comma (,)",
+        "gujarati": "અલ્પવિરામ(,)"
+      },
+      "B": {
+        "english": "Hyphen (-)",
+        "gujarati": "હાઇફન (-)"
+      },
+      "C": {
+        "english": "Period (_)",
+        "gujarati": "અવધિ (_)"
+      },
+      "D": {
+        "english": "Slash (/)",
+        "gujarati": "સ્લેશ (/)"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_018",
+    "questionNumber": 18,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Choose the correct response for the given question. \"How have you been\"? . \"How have you been\"?",
+    "questionGujarati": "આપે સાચો જવાબ પસંદ કરો",
+    "options": {
+      "A": {
+        "english": "On vacation_And you?",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Same to you",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Very well, And you?",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Thank you_And you?",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_019",
+    "questionNumber": 19,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Choose the correct response of the given question. \"When did the accident hap. \"When did the accident happen\" ?",
+    "questionGujarati": "સવાલનો સાચો જવાબ પસંદ કરો",
+    "options": {
+      "A": {
+        "english": "On the table",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "At 10:30 last night",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "in the hotel",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "during travelling",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_020",
+    "questionNumber": 20,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Choose the correct tense of the verb. \"I_______music when I was child\" .“I_______music when I was child\"",
+    "questionGujarati": "ક્રિયાપદનો પસંદ કરો",
+    "options": {
+      "A": {
+        "english": "had learnt",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "learn",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "will learn",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "am learning",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_021",
+    "questionNumber": 21,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Curriculum vitae is also known as______________",
+    "questionGujarati": "કરીકુલમ વિટિએ _____________ ઓળખાય છે",
+    "options": {
+      "A": {
+        "english": "leave application",
+        "gujarati": "રજા અરજી"
+      },
+      "B": {
+        "english": "resume",
+        "gujarati": "રેઝયુમ"
+      },
+      "C": {
+        "english": "job application form",
+        "gujarati": "જોબ એપ્લિકેશન ફોર્મ"
+      },
+      "D": {
+        "english": "circular",
+        "gujarati": "પરિપત્ર"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_022",
+    "questionNumber": 22,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with comparative adjective. \"Your pencil is ______than mine\" . “Your pencil is _______ than mine\"",
+    "questionGujarati": "તુલ વિશેષણ સાથે ખાલી જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "thick",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "sharper",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "blunt",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "sharp",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_023",
+    "questionNumber": 23,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with correct future tense of verb. \"We ______ to the zoo after Br. \"We _____to the zoo after Breakfas",
+    "questionGujarati": "ભાવિ ક્રિયાપદના યોગ્ય ભાવિ સાથે ખાલી જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "had gone",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "will go",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "went",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "are going",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_024",
+    "questionNumber": 24,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with present progressive tense of the verb. \"The train ___ throu. \"The train _____through th",
+    "questionGujarati": "ક્રિયાપદના વર્તમાન પ્રગતિશીલ તાલીમ સાથે ખાલી જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "is passing",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "passed",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "was passing",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "had passed",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_025",
+    "questionNumber": 25,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with proper interrogative adjective. ____are you going? . ____are you going?",
+    "questionGujarati": "योग्य પૂછ સાથે ખાલી જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "What",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Who",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Where",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Which",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_026",
+    "questionNumber": 26,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with proper pronoun. \"I made this cake______. . \"I made this cake_________.",
+    "questionGujarati": "યોગ્ય સર્વનામ સાથે ભરો",
+    "options": {
+      "A": {
+        "english": "yourself",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "myself",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "himself",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "itself",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_027",
+    "questionNumber": 27,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with proper pronoun. \"She made this cake______.\" . \"She made this cake_______.\"",
+    "questionGujarati": "યોગ્ય સર્વનામ જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "myself",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "himself",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "itself",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "herself",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_028",
+    "questionNumber": 28,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with proper reflexive pronoun. \"She has hurt______.\" .\" She has hurt______.\"",
+    "questionGujarati": "યોગ્ય રિફ્લે સાથે ખાલી જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "himself",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "herself",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "itself",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "myself",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_029",
+    "questionNumber": 29,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with suitable adjective for the given sentence \"The little girl's.... revealed her mischief\" . \"The litt eyes revealed her mischief\"",
+    "questionGujarati": "આપેલ વાક્ય માટે યોગ્ય વિશેષણ સાથે ખાલી જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "weak",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "twinkling",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "short sighted",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "chubby",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_030",
+    "questionNumber": 30,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with suitable place preposition. \"My house is _____ the third flo. \"My house is _______the third floor\"",
+    "questionGujarati": "સ્થાનની તૈયારી સાથે ખાલી જગ્યા ભરો",
+    "options": {
+      "A": {
+        "english": "at",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "on",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "in",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "under",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_031",
+    "questionNumber": 31,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the correct question word. \"_____is the speaker at the function?\" .\"______is the speaker at the function?\"",
+    "questionGujarati": "સાચો પ્રશ્ન ભરો",
+    "options": {
+      "A": {
+        "english": "Who",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Why",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "What",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "When",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_032",
+    "questionNumber": 32,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Low level language is also called __________.",
+    "questionGujarati": "નીચલા સ્તરની ભાષાને ___________પ આવે છે.",
+    "options": {
+      "A": {
+        "english": "source code",
+        "gujarati": "સોર્સ કોડ"
+      },
+      "B": {
+        "english": "machine language",
+        "gujarati": "મશીન લેંગ્વેજ"
+      },
+      "C": {
+        "english": "middle ware",
+        "gujarati": "મિડલ વેર"
+      },
+      "D": {
+        "english": "assembly language",
+        "gujarati": "એસેમ્બલી લેંગ્વેજ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_033",
+    "questionNumber": 33,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Pronunciation refers to_____________",
+    "questionGujarati": "ઉચ્ચારણ__________ને સંદર્ભે છે.",
+    "options": {
+      "A": {
+        "english": "punctuation",
+        "gujarati": "વિરામચિહ્નો"
+      },
+      "B": {
+        "english": "consonant",
+        "gujarati": "વ્યંજન"
+      },
+      "C": {
+        "english": "diphthong",
+        "gujarati": "ડિપ્થોંગ"
+      },
+      "D": {
+        "english": "production of sound",
+        "gujarati": "અવાજ ઉત્પાદન"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_034",
+    "questionNumber": 34,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Re-arrange the following set of words into meaningful sentence. \"teacher / scho she / a / as\". . \"teacher / school / worke",
+    "questionGujarati": "શબ્દોના સમૂહને અર્થપૂર્ણ વાક્યમાં ફરીથી ગોઠવો",
+    "options": {
+      "A": {
+        "english": "She teacher worked as a school",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "She worked as a school teacher",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Worked she as a school teacher",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "School worked as a she teacher",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_035",
+    "questionNumber": 35,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Rise and fall of pitch of voice is called__________",
+    "questionGujarati": "અવાજની પિચની ઉદય અને પતનને_________કહેવામાં આવે છે",
+    "options": {
+      "A": {
+        "english": "consonant",
+        "gujarati": "વ્યંજન"
+      },
+      "B": {
+        "english": "vowel",
+        "gujarati": "સ્વર"
+      },
+      "C": {
+        "english": "pronunciation",
+        "gujarati": "ઉચ્ચાર"
+      },
+      "D": {
+        "english": "intonation",
+        "gujarati": "સૃષ્ટિ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_036",
+    "questionNumber": 36,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The word that expresses a sudden and strong feeling is called_______",
+    "questionGujarati": "જે શબ્દ અ તીવ્ર લાગણી વ્યક્ત કરે છે તેને_________કહેવામાં આવે છે.",
+    "options": {
+      "A": {
+        "english": "apostrophe",
+        "gujarati": "લુપ્તાશર ચિહ્ના"
+      },
+      "B": {
+        "english": "interjection",
+        "gujarati": "અવરોધ"
+      },
+      "C": {
+        "english": "punctuation",
+        "gujarati": "વિરામચિહ્ન"
+      },
+      "D": {
+        "english": "conjunction",
+        "gujarati": "જોડાણમાં"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_037",
+    "questionNumber": 37,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "When you greet higher official's such as Teacher, Instructor or Supervisor, you s",
+    "questionGujarati": "જ્યારે તમે ઉચ્ચ ઓફિશિયલ જેવા કે શિક્ષક, પ્રશિક્ષક અથવા સુપરવાઈઝરને અભિવાદન કરો છો _________નો ઉપયોગ કરવો જોઈએ",
+    "options": {
+      "A": {
+        "english": "Hi",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Good morning",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Hey",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Hello",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_038",
+    "questionNumber": 38,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which is a silent letter in the word \"ANSWER\"?",
+    "questionGujarati": "આ શબ્દમાં સાઇલેંટ લેટર કયો છે \"",
+    "options": {
+      "A": {
+        "english": "S",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "W",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "R",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "E",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_039",
+    "questionNumber": 39,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a \"Do's\" of discussion etiquettes? \"Do's\"",
+    "questionGujarati": "ચર્ચા શિષ્ટાચારનું એકકયું છે?",
+    "options": {
+      "A": {
+        "english": "Use impolite or rude language",
+        "gujarati": "અશિષ્ટ અથવા અસભ્ય ભાષાનો ઉપયોગ કરવો"
+      },
+      "B": {
+        "english": "Talk about irrelevant details",
+        "gujarati": "અપ્રસ્તુત વિગતો વિશે વાત કવી"
+      },
+      "C": {
+        "english": "Listen to others",
+        "gujarati": "બીજાને સાંભળવું"
+      },
+      "D": {
+        "english": "Loose your temper",
+        "gujarati": "તમારા સ્વભાવ ગુમાવવું"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_040",
+    "questionNumber": 40,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a \"Don't\" of discussion etiquette? \"Don't\"",
+    "questionGujarati": "ચર્ચા શિષ્ટાચારનું એકકયું છે",
+    "options": {
+      "A": {
+        "english": "Be open minded",
+        "gujarati": "ખુલ્લા મનનું બનો"
+      },
+      "B": {
+        "english": "Listen to others",
+        "gujarati": "બીજાને સાંભળો"
+      },
+      "C": {
+        "english": "Use moderate tone",
+        "gujarati": "મધ્યમ સ્વરનો ઉપયોગ કરો"
+      },
+      "D": {
+        "english": "Argue unnecessary",
+        "gujarati": "બિનજરૂરી દલીલ કરો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_041",
+    "questionNumber": 41,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a brain of computer?",
+    "questionGujarati": "કમ્પ્યુટરનું મગજ કયું છે?",
+    "options": {
+      "A": {
+        "english": "CPU",
+        "gujarati": "સી. પી. યુ."
+      },
+      "B": {
+        "english": "Keyboard",
+        "gujarati": "કીબોર્ડ"
+      },
+      "C": {
+        "english": "Monitor",
+        "gujarati": "મોનિટર"
+      },
+      "D": {
+        "english": "Hard disk",
+        "gujarati": "હાર્ડ ડિસ્ક"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_042",
+    "questionNumber": 42,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is an exclamatory sentence?",
+    "questionGujarati": "કયુ એક અકસકલેમેટ્રી વાક્ય છે?",
+    "options": {
+      "A": {
+        "english": "Your house is beautiful.",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "What a beautiful house it is!",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "It is a beautiful house.",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Is it a beautiful house?",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_043",
+    "questionNumber": 43,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is in active voice?",
+    "questionGujarati": "કયો વાક્ય એકિટવ વોઇસ માં છે?",
+    "options": {
+      "A": {
+        "english": "We were driven home by dad.",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ram has passed the exam.",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "The ball was caught by him.",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "The book was being read by her.",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_044",
+    "questionNumber": 44,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is in passive voice?",
+    "questionGujarati": "કયો વાક્ય પેસિવ વોઇસ માં છે?",
+    "options": {
+      "A": {
+        "english": "Mohan is painting a house.",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Her birthday was celebrated by us.",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "She was reading a book.",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "I have seen that movie.",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_045",
+    "questionNumber": 45,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT a benefit of the role playing?",
+    "questionGujarati": "કયો એક ફાયદો ભૂમિકા ભજવવાનો",
+    "options": {
+      "A": {
+        "english": "Develops listening skill",
+        "gujarati": "સાંભળવાની કુશળતા વિકસાવે છે"
+      },
+      "B": {
+        "english": "Develops boredom",
+        "gujarati": "કંટાળાને વિકસાવે છે."
+      },
+      "C": {
+        "english": "Develops creative problem-solving skill",
+        "gujarati": "સર્જનાત્મક સમસ્યા હલ કરવાની કુશળતા વિકસાવે છે"
+      },
+      "D": {
+        "english": "Builds confidence",
+        "gujarati": "આત્મવિશ્વાસ ઉભો કરે છે"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_046",
+    "questionNumber": 46,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT a vowel?",
+    "questionGujarati": "કયો એક સ્વર નથી?",
+    "options": {
+      "A": {
+        "english": "a",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "f",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "i",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "e",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_047",
+    "questionNumber": 47,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one of the following is a good office etiquette?",
+    "questionGujarati": "નીચેનામાંથી કયું સારું ઓફિ",
+    "options": {
+      "A": {
+        "english": "One should have fancy mobile ring tone",
+        "gujarati": "ફેન્સી મોબાઇલ રિંગ ટોન હોવો જોઈએ"
+      },
+      "B": {
+        "english": "One should dress formally",
+        "gujarati": "કોઈએ ફોર્મલ પોશાક પહેરવો જોઈએ"
+      },
+      "C": {
+        "english": "One should litter one's work place",
+        "gujarati": "એકના કાર્યસ્થળ પર કચરા કરવો જોઈએ"
+      },
+      "D": {
+        "english": "One should not be punctual to work",
+        "gujarati": "કોઈએ કામ કરવા માટે નિયમિત ન હોવું જોઈએ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_048",
+    "questionNumber": 48,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Word that is pronounced the same as another word but differs in meaning is ca",
+    "questionGujarati": "શબ્દ બીજા શબ્દની જેમ ઉચ્ચારવામાં આવે છે પરંતુ અર્થમાં અલગ હોય છે તે શબ્દને____કહેવા",
+    "options": {
+      "A": {
+        "english": "homograph",
+        "gujarati": "હોમોગ્રાફ"
+      },
+      "B": {
+        "english": "homophone",
+        "gujarati": "હોમોફોન"
+      },
+      "C": {
+        "english": "diphthong",
+        "gujarati": "ડિપ્થોંગ"
+      },
+      "D": {
+        "english": "syllable",
+        "gujarati": "સિલેબલ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_049",
+    "questionNumber": 49,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "_______can help me learn English. _______",
+    "questionGujarati": "મને અંગ્રેજી શીખવામાં મદદ કરી શકે છે.",
+    "options": {
+      "A": {
+        "english": "fear",
+        "gujarati": "ભય"
+      },
+      "B": {
+        "english": "dedication",
+        "gujarati": "સમપર્ણ"
+      },
+      "C": {
+        "english": "shyness",
+        "gujarati": "સંકોચ"
+      },
+      "D": {
+        "english": "anger",
+        "gujarati": "ગુસ્સો"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_050",
+    "questionNumber": 50,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which punctuation mark should be used in the following sentence? Is there any here punctuation mark (? Is the engineer here",
+    "questionGujarati": "નીચેના વાક્યમાં કયાવિરામચિહ્ન)નો ઉપયોગ કરવો જોઈએ",
+    "options": {
+      "A": {
+        "english": ", (comma)",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "? (question mark)",
+        "gujarati": ""
+      },
+      "C": {
+        "english": ". (full stop)",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "! (exclamation)",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_051",
+    "questionNumber": 51,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "When is capital letter used?",
+    "questionGujarati": "મોટા અક્ષરનો ઉપયોગ ક્યારે થાય છે?",
+    "options": {
+      "A": {
+        "english": "Beginning of a sentence",
+        "gujarati": "વાક્યની શરૂઆત"
+      },
+      "B": {
+        "english": "Names of places",
+        "gujarati": "સ્થાનોના નામ"
+      },
+      "C": {
+        "english": "Names of persons",
+        "gujarati": "વ્યક્તિ ઓના નામ"
+      },
+      "D": {
+        "english": "All the above",
+        "gujarati": "ઉપરોક્ત તમામ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_052",
+    "questionNumber": 52,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one of the following is a describing word?",
+    "questionGujarati": "નીચેનામાંથી કયો એક વર્ણન કરતો",
+    "options": {
+      "A": {
+        "english": "eat",
+        "gujarati": "ખાવું"
+      },
+      "B": {
+        "english": "repair",
+        "gujarati": "સમારકામ"
+      },
+      "C": {
+        "english": "hot",
+        "gujarati": "ગરમ"
+      },
+      "D": {
+        "english": "soup",
+        "gujarati": "સૂપ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_053",
+    "questionNumber": 53,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "When someone says 'Thank you' we should reply and say______",
+    "questionGujarati": "જ્યારે કોઈ વ્યક્તિ (આભાર)' કહે ત્યારે આપણે જવાબ આપવો જોઈએ અને_______કહેવું જોઈએ.",
+    "options": {
+      "A": {
+        "english": "Thank you.",
+        "gujarati": "આભાર"
+      },
+      "B": {
+        "english": "How are you?",
+        "gujarati": "તમે કેમ છો?"
+      },
+      "C": {
+        "english": "You're welcome.",
+        "gujarati": "ભલે પધાર્યા"
+      },
+      "D": {
+        "english": "Bye-bye",
+        "gujarati": "આવજો"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_054",
+    "questionNumber": 54,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Choose the odd word. odd (",
+    "questionGujarati": "વિચિત્ર) શબ્દ પસંદ કરો.",
+    "options": {
+      "A": {
+        "english": "paper",
+        "gujarati": "પેપર"
+      },
+      "B": {
+        "english": "sorry",
+        "gujarati": "માફ કરશો"
+      },
+      "C": {
+        "english": "please",
+        "gujarati": "કૃપા કરીને"
+      },
+      "D": {
+        "english": "thanks",
+        "gujarati": "આભાર"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_055",
+    "questionNumber": 55,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "I am a welder. I work with _______.",
+    "questionGujarati": "હું વેલ્ડર છું. હું______સાથે કામ કરું છું",
+    "options": {
+      "A": {
+        "english": "nail polish",
+        "gujarati": "नेઇલ પોલીશ"
+      },
+      "B": {
+        "english": "welding tools",
+        "gujarati": "વેલ્ડીંગ સાધનો"
+      },
+      "C": {
+        "english": "laptops",
+        "gujarati": "લેપટોપ"
+      },
+      "D": {
+        "english": "robots",
+        "gujarati": "રોબોટ્સ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_056",
+    "questionNumber": 56,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Today's weather is going to be_________",
+    "questionGujarati": "આજનું હવામાન_________રહેશે.",
+    "options": {
+      "A": {
+        "english": "Urgent",
+        "gujarati": "અર્જન્ટ"
+      },
+      "B": {
+        "english": "Hopeful",
+        "gujarati": "આશાવાદી"
+      },
+      "C": {
+        "english": "Blue",
+        "gujarati": "વાદળી"
+      },
+      "D": {
+        "english": "Warm",
+        "gujarati": "ગરમ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_057",
+    "questionNumber": 57,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The word 'when' denotes_________ when (",
+    "questionGujarati": "જ્યારે)' શબ્દ _________નો અર્થ કરે છે.",
+    "options": {
+      "A": {
+        "english": "place",
+        "gujarati": "સ્થળ"
+      },
+      "B": {
+        "english": "thing",
+        "gujarati": "વસ્તુ"
+      },
+      "C": {
+        "english": "person",
+        "gujarati": "વ્યક્તિ"
+      },
+      "D": {
+        "english": "time",
+        "gujarati": "સમય"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_058",
+    "questionNumber": 58,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Having a clear idea of our personality including strengths, weaknesses, thought motivation, values etc is called _________",
+    "questionGujarati": "શક્તિ ઓ, નબળાઈઓ, વિચારો, માન્યતાઓ, પ્રે વગેરે સહિત આપણા વ્યક્તિ ત્વનો સ્પષ્ટ ખ્યાલ રાખવાને _________ કહેવાય છે.",
+    "options": {
+      "A": {
+        "english": "Self Awareness",
+        "gujarati": "સ્વજાગૃતિ"
+      },
+      "B": {
+        "english": "Myth",
+        "gujarati": "દંતકથા"
+      },
+      "C": {
+        "english": "Threat",
+        "gujarati": "ધમકી"
+      },
+      "D": {
+        "english": "Belief",
+        "gujarati": "માન્યતા"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_059",
+    "questionNumber": 59,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "_______are the abilities and qualities you have as a person that helps you grow and career. _______",
+    "questionGujarati": "એ વ્યક્તિ તરીકે તમારી પાસે રહેલી ક્ષમતાઓ અને ગુણો છે જે તમને જીવ કારકિર્દીમાં સારી રીતે વિકાસ કરવામાં મદદ કરે છે.",
+    "options": {
+      "A": {
+        "english": "Personal weaknesses",
+        "gujarati": "વ્યક્તિ ગત નબળાઈઓ"
+      },
+      "B": {
+        "english": "Threats",
+        "gujarati": "ધમકીઓ"
+      },
+      "C": {
+        "english": "Personal Strengths",
+        "gujarati": "વ્યક્તિ ગત શક્તિ ઓ"
+      },
+      "D": {
+        "english": "Opportunities",
+        "gujarati": "તકો"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_060",
+    "questionNumber": 60,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "_______are the qualities that are considered negative, and need to be worked on",
+    "questionGujarati": "એવા ગુણો છે જેને નકારાત્મક ગણવામાં આવે છે અને તેના પર કામ કરવાની જરૂર છે.",
+    "options": {
+      "A": {
+        "english": "Personal Strengths",
+        "gujarati": "વ્યક્તિ ગત શક્તિ ઓ"
+      },
+      "B": {
+        "english": "Opportunities",
+        "gujarati": "તકો"
+      },
+      "C": {
+        "english": "Threats",
+        "gujarati": "ધમકીઓ"
+      },
+      "D": {
+        "english": "Personal weaknesses",
+        "gujarati": "વ્યક્તિ ગત નબળાઈઓ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_061",
+    "questionNumber": 61,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of the following is an example of personal weakness?",
+    "questionGujarati": "નીચેનામાંથી કયું વ્ય નબળાઈનું ઉદાહરણ છે?",
+    "options": {
+      "A": {
+        "english": "Hard working",
+        "gujarati": "ખુબ મહેનતું"
+      },
+      "B": {
+        "english": "Being lazy",
+        "gujarati": "આળસુ બનવું"
+      },
+      "C": {
+        "english": "Active",
+        "gujarati": "સક્રિય"
+      },
+      "D": {
+        "english": "Confidence",
+        "gujarati": "આત્મવિશ્વાસ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_062",
+    "questionNumber": 62,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Goals are of 2 types _____",
+    "questionGujarati": "લક્ષ્યો 2 પ્રકારના હોય છે:",
+    "options": {
+      "A": {
+        "english": "Good and bad goals",
+        "gujarati": "સારા અને ખરાબ લક્ષ્યો"
+      },
+      "B": {
+        "english": "Fixed-term and non-fixed term goals",
+        "gujarati": "ફિક્સ્ડ ટર્મ અને નોન-ફિક્સ ટર્મ ગોલ્સ"
+      },
+      "C": {
+        "english": "Long-term and short-term goals",
+        "gujarati": "લાંબા ગાળાના અને ટૂંકા ગાળાના લક્ષ્યો"
+      },
+      "D": {
+        "english": "Rich and poor goals",
+        "gujarati": "શ્રીમંત અને ગરીબ લક્ષ્યો"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_063",
+    "questionNumber": 63,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of these is a sign of good stress?",
+    "questionGujarati": "આમાંથી કયું સારા તણાવની નિશાની છે?",
+    "options": {
+      "A": {
+        "english": "It makes you doubt yourself.",
+        "gujarati": "તે તમને તમારી જાત પર શંકા કરે છે."
+      },
+      "B": {
+        "english": "Does not lead to long-term tension, loss of sleep.",
+        "gujarati": "લાંબા ગાળાના તણાવ, ઊંઘની ખોટ તરફ દોરી જતું નથી."
+      },
+      "C": {
+        "english": "Makes you physically ill or causes pain.",
+        "gujarati": "તમને શારીરિક રીતે બીમાર બનાવે છે અથવા પીડાનું કારણ બને છે."
+      },
+      "D": {
+        "english": "Makes you physically ill",
+        "gujarati": "તમને શારીરિક રીતે બીમાર બનાવે છે"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_064",
+    "questionNumber": 64,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "An activity that stops or reduces stress is called a stress buster. Which of the fo according to you is not a stress buster?",
+    "questionGujarati": "એવી પ્રવૃત્તિ કે જે તણાવને અટકાવે છે અથવા ઘટા બસ્ટર કહેવામાં આવે છે. તમારા મતે નીચેનામાંથી કયું સ્ટ્રેસ બસ્ટર નથી?",
+    "options": {
+      "A": {
+        "english": "Gardening",
+        "gujarati": "બાગકામ"
+      },
+      "B": {
+        "english": "Spending long hours thinking about the problem.",
+        "gujarati": "સમસ્યા વિશે વિચારવામાં લાંબા કલાકો પસાર કરો."
+      },
+      "C": {
+        "english": "Listening to music.",
+        "gujarati": "સંગીત ને સાંભળવું"
+      },
+      "D": {
+        "english": "Going to bed on time.",
+        "gujarati": "સમયસર સુવા જવું."
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_065",
+    "questionNumber": 65,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of the following is true about stress?",
+    "questionGujarati": "તણાવ વિશે નીચેનામાંથી કયું સાચું છે?",
+    "options": {
+      "A": {
+        "english": "Stress can be managed",
+        "gujarati": "તણાવને નિયંત્રિત કરી શકાય છે"
+      },
+      "B": {
+        "english": "Stress cannot be controlled",
+        "gujarati": "તણાવને કાબૂમાં રાખી શકાતો નથી"
+      },
+      "C": {
+        "english": "Stress can not be decreased",
+        "gujarati": "તણાવ ઓછો થઈ શકતો નથી"
+      },
+      "D": {
+        "english": "All of the above",
+        "gujarati": "ઉપરોક્ત તમામ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_066",
+    "questionNumber": 66,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of the following statements is true?",
+    "questionGujarati": "નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": {
+      "A": {
+        "english": "We need to pursue a course to even solve a simple problem",
+        "gujarati": "અમારે એક સરળ સમસ્યાને ઉકેલવા માટે પણ કોર્સ કરવાની જરૂર છે."
+      },
+      "B": {
+        "english": "The more problems you solve, the better you will get at problem solving!",
+        "gujarati": "તમે જેટલી વધુ સમસ્યાઓ હલ કરશો, તેટલી સારી રીતે તમે સમસ્યાનું નિરાકરણ મેળવશો!"
+      },
+      "C": {
+        "english": "Only experts can solve any problem",
+        "gujarati": "માત્ર નિષ્ણાતો કોઈપણ સમસ્યા હલ કરી શકે છે"
+      },
+      "D": {
+        "english": "It is not important to solve any problem",
+        "gujarati": "કોઈપણ સમસ્યાનો ઉકેલ લાવવા માટે તે મહત્વનું નથી"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_067",
+    "questionNumber": 67,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of these should be considered while making decisions?",
+    "questionGujarati": "નિર્ણય લેતી વખતે ધ્યાન રાખવું જોઈએ?",
+    "options": {
+      "A": {
+        "english": "The choices of your friends",
+        "gujarati": "તમારા મિત્રોની પસંદગીઓ"
+      },
+      "B": {
+        "english": "Your personal priorities.",
+        "gujarati": "તમારી વ્યક્તિ ગત પ્રાથમિકતાઓ"
+      },
+      "C": {
+        "english": "The rules of your community",
+        "gujarati": "તમારા સમુદાયના નિયમો"
+      },
+      "D": {
+        "english": "Your mood",
+        "gujarati": "તમારો મૂડ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_068",
+    "questionNumber": 68,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "This intention to move out of one's place to another for better jobs is called____",
+    "questionGujarati": "નોકરીઓ માટે પોતાની જગ્યાએથી બીજા સ્થળે જવાના આ ઈરાદાને _____કહેવાય છે.",
+    "options": {
+      "A": {
+        "english": "Litigation",
+        "gujarati": "મુકદ્દમા"
+      },
+      "B": {
+        "english": "Mitigation",
+        "gujarati": "શમન"
+      },
+      "C": {
+        "english": "Migration",
+        "gujarati": "સ્થળાંતર"
+      },
+      "D": {
+        "english": "Irrigation",
+        "gujarati": "સિંચાઈ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_069",
+    "questionNumber": 69,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is a comfort zone?",
+    "questionGujarati": "કમ્ફર્ટ ઝોન શું છે?",
+    "options": {
+      "A": {
+        "english": "It is a place where children live.",
+        "gujarati": "તે એક એવી જગ્યા છે જ્યાંાં બાળકો રહે છે."
+      },
+      "B": {
+        "english": "It is a place where we go to sleep.",
+        "gujarati": "તે એવી જગ્યા છે જ્યાંાં આપણે સૂવા જઈએ છીએ."
+      },
+      "C": {
+        "english": "A place designed in airport for resting.",
+        "gujarati": "એરપોર્ટમાં આરામ કરવા માટે રચાયેલ જગ્યા."
+      },
+      "D": {
+        "english": "Our familiar lifestyle and behaviour is our comfort zone.",
+        "gujarati": "આપણી પરિચિત જીવનશૈલી અને વર્તન એ આપણો કમ્ફર્ટ ઝોન છે."
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_070",
+    "questionNumber": 70,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of these statements is true?",
+    "questionGujarati": "આમાંથી કયું વિધાન સાચું છે?",
+    "options": {
+      "A": {
+        "english": "All jobs are available in all cities.",
+        "gujarati": "તમામ નોકરીઓ તમામ શહેરોમાં ઉપલબ્ધ છે."
+      },
+      "B": {
+        "english": "Salary in metro cities is always higher than small towns",
+        "gujarati": "મેટ્રો શહેરોમાં પગાર હંમેશા નાના શહેરો કરતા વધારે હોય છે"
+      },
+      "C": {
+        "english": "Some cities have more opportunities than others for certain job roles",
+        "gujarati": "અમુક શહેરોમાં અમુક નોકરીની ભૂમિકાઓ માટે અન્ય કરતાં વધુ તકો હોય છે."
+      },
+      "D": {
+        "english": "Only a few cities have job opportunities.",
+        "gujarati": "માત્ર અમુક શહેરોમાં જ નોકરીની તકો છે."
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_071",
+    "questionNumber": 71,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of these expenses are incurred when we move to a new city?",
+    "questionGujarati": "જ્યારે આપણે જઈએ ત્યારે આમાંથી કયો ખર્ચ થાય છે?",
+    "options": {
+      "A": {
+        "english": "Buying shoes",
+        "gujarati": "જૂતાની ખરીદી"
+      },
+      "B": {
+        "english": "Buying new clothes",
+        "gujarati": "નવા કપડાંની ખરીદી"
+      },
+      "C": {
+        "english": "Buying books",
+        "gujarati": "પુસ્તકોની ખરીદી"
+      },
+      "D": {
+        "english": "Rent of an accommodation",
+        "gujarati": "આવાસનું ભાડું"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_072",
+    "questionNumber": 72,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which among these are not good manners while travelling by public transport?",
+    "questionGujarati": "પરિવહન દ્વારા મુસાફરી કરતી વખતે આમાંથી કઈ સારી રીતભાત નથી?",
+    "options": {
+      "A": {
+        "english": "Speak in a low voice.",
+        "gujarati": "નીચા અવાજમાં બોલો."
+      },
+      "B": {
+        "english": "Be polite to fellow passengers and staff.",
+        "gujarati": "સાથી મુસાફરો અને સ્ટાફ સાથે નમ્ર બનો."
+      },
+      "C": {
+        "english": "Follow the instructions of the cabin manager.",
+        "gujarati": "કેબિન મેનેજરની સૂચનાઓનું પાલન કરો."
+      },
+      "D": {
+        "english": "Push back our seat without checking with the person on the back seat",
+        "gujarati": "પાછળની સીટ પરની વ્યક્તિ સાથે તપાસ કર્યા વિના અમારી સીટને પાછળ ધકેલી દો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_073",
+    "questionNumber": 73,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of these documents are not compulsorily required for international trave",
+    "questionGujarati": "દસ્તાવેજો આંતરરાષ્ટ્રીય મુસાફરી માટે ફરજિયાતપણે જરૂરી નથી?",
+    "options": {
+      "A": {
+        "english": "Passport",
+        "gujarati": "પાસપોર્ટ"
+      },
+      "B": {
+        "english": "Electricity Bill",
+        "gujarati": "વીજળી બિલ"
+      },
+      "C": {
+        "english": "Visa",
+        "gujarati": "વિઝા"
+      },
+      "D": {
+        "english": "Personal identification (eg. Aadhaar Card)",
+        "gujarati": "વ્યક્તિ ગત ઓળખ (દા.ત. આધાર કાર્ડ)"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_074",
+    "questionNumber": 74,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Choose the correct context of the given expression in group discussion. \"Excuse.\" Excuse me, I would_____",
+    "questionGujarati": "___” જૂથ ચર્ચામાં આપેલ અભિવ્યક્તિ નો સાચો સંદર્ભ પસંદ કરો",
+    "options": {
+      "A": {
+        "english": "Agreeing",
+        "gujarati": "સંમતિ"
+      },
+      "B": {
+        "english": "Emphasizing a point",
+        "gujarati": "મુદ્દા પર ભાર મૂકવો"
+      },
+      "C": {
+        "english": "Summarizing",
+        "gujarati": "સારાંશ"
+      },
+      "D": {
+        "english": "Interrupting",
+        "gujarati": "વિક્ષેપિત"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_075",
+    "questionNumber": 75,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Communication that involves exchanging information without use of words is ca",
+    "questionGujarati": "સંદેશાવ્યવહાર કે જેમાં શબ્દોનો ઉપયોગ કર્યા વિના માહિતીની આપલે થાય છે તેને _____કહે",
+    "options": {
+      "A": {
+        "english": "verbal communication",
+        "gujarati": "મૌખિક વાતચીત"
+      },
+      "B": {
+        "english": "written communication",
+        "gujarati": "લેખિત સંદેશાવ્યવહાર"
+      },
+      "C": {
+        "english": "pictorial communication",
+        "gujarati": "સચિત્ર વાતચીત"
+      },
+      "D": {
+        "english": "non verbal communication",
+        "gujarati": "અમૌખિક માહિતીવ્યવહાર"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_076",
+    "questionNumber": 76,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Dedication to a particular work is called____",
+    "questionGujarati": "કોઈ ચોક્કસ કાર્યને સમર્પિત હોય તેને__ આવે છે",
+    "options": {
+      "A": {
+        "english": "commitment",
+        "gujarati": "પ્રતિબદ્ધતા"
+      },
+      "B": {
+        "english": "Intelligence",
+        "gujarati": "બુદ્ધિ"
+      },
+      "C": {
+        "english": "integrity",
+        "gujarati": "અખંડિતતા"
+      },
+      "D": {
+        "english": "confidence",
+        "gujarati": "આત્મવિશ્વાસ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_077",
+    "questionNumber": 77,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Expansions of SMS is______ SMS",
+    "questionGujarati": "ના વિસ્તરણ _____છે",
+    "options": {
+      "A": {
+        "english": "Short Message Service",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Simple Memo Service",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Short Mail Service",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Simple Message Service",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_078",
+    "questionNumber": 78,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "For \"SMART\" Goal, S stands for _______ \"SMART\" , S",
+    "questionGujarati": "લક્ષ્ય માટેનો અર્થ _______ થા",
+    "options": {
+      "A": {
+        "english": "Specific",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Strength",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Social",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Scientific",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_079",
+    "questionNumber": 79,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Gesture \"biting nails\" shows_______ \"",
+    "questionGujarati": "દાંત થી નખ કાપવા\" ના હાવભાવ _______બતા",
+    "options": {
+      "A": {
+        "english": "defensiveness",
+        "gujarati": "રક્ષણાત્મકતા"
+      },
+      "B": {
+        "english": "confidence",
+        "gujarati": "આત્મવિશ્વાસ"
+      },
+      "C": {
+        "english": "insecurity",
+        "gujarati": "અસલામતી"
+      },
+      "D": {
+        "english": "boredom",
+        "gujarati": "કંટાળો"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_080",
+    "questionNumber": 80,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Gesture \"Brisk and erect walking\" shows ____",
+    "questionGujarati": "ઝડપી અને ટટ્ટાર ચાલવું\" ના હાવભાવ છે.",
+    "options": {
+      "A": {
+        "english": "defensiveness",
+        "gujarati": "રક્ષણાત્મકતા"
+      },
+      "B": {
+        "english": "confidence",
+        "gujarati": "આત્મવિશ્વાસ"
+      },
+      "C": {
+        "english": "boredom",
+        "gujarati": "કંટાળો"
+      },
+      "D": {
+        "english": "insecurity",
+        "gujarati": "અસલામતી"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_081",
+    "questionNumber": 81,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Goals are categorized as ________",
+    "questionGujarati": "લક્ષ્યોને __________ તરીકે વર્ગીકૃત કરવામાં આવ્યા",
+    "options": {
+      "A": {
+        "english": "short-term and long-term",
+        "gujarati": "ટૂંકા ગાળાના અને લાંબા ગાળાના"
+      },
+      "B": {
+        "english": "inner and outer",
+        "gujarati": "આંતરિક અને બાહ્ય"
+      },
+      "C": {
+        "english": "good and bad",
+        "gujarati": "સારું અને ખરાબ"
+      },
+      "D": {
+        "english": "intrinsic and extrinsic",
+        "gujarati": "ઇન્ટરિનસિક એન્ડ એક્સટ્રીન્સિક"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_082",
+    "questionNumber": 82,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Listening to Railway or Flight announcement, teacher's lecture comes under ___",
+    "questionGujarati": "અથવા ફ્લાઇટની ઘોષણા સાંભળવાનું, શિક્ષકનું વ્યાખ્યાન હેઠળ _______આવે છે",
+    "options": {
+      "A": {
+        "english": "appreciative listening",
+        "gujarati": "પ્રશંસાત્મક શ્રવણ"
+      },
+      "B": {
+        "english": "comprehensive listening",
+        "gujarati": "વ્યાપક શ્રવણ"
+      },
+      "C": {
+        "english": "critical listening",
+        "gujarati": "ટીકાત્મક સાંભળવું"
+      },
+      "D": {
+        "english": "therapeutic listening",
+        "gujarati": "રોગનિવારક શ્રવણ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_083",
+    "questionNumber": 83,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Motivation is categories into _______",
+    "questionGujarati": "પ્રેરણા એ ______ વર્ગમાં આવે છે",
+    "options": {
+      "A": {
+        "english": "inner and outer",
+        "gujarati": "આંતરિક અને બાહ્ય"
+      },
+      "B": {
+        "english": "good and bad",
+        "gujarati": "સારું અને ખરાબ"
+      },
+      "C": {
+        "english": "high and low",
+        "gujarati": "ઉચ્ચ અને નીચું"
+      },
+      "D": {
+        "english": "intrinsic and extrinsic",
+        "gujarati": "ઇન્ટરિનસિક એન્ડ એકસટ્રીન્સિક"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_084",
+    "questionNumber": 84,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Noise, physical discomfort of hotness or coldness comes under________",
+    "questionGujarati": "અવાજ, અગવડતા - ઉષ્મા અથવા ઠંડક_______ હેઠળ આવે છે",
+    "options": {
+      "A": {
+        "english": "environment barrier",
+        "gujarati": "પર્યાવરણ અવરોધ"
+      },
+      "B": {
+        "english": "language barrier",
+        "gujarati": "ભાષા અવરોધ"
+      },
+      "C": {
+        "english": "perception barrier",
+        "gujarati": "કલ્પના અવરોધ"
+      },
+      "D": {
+        "english": "culture barrier",
+        "gujarati": "સંસ્કૃતિ અવરોધ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_085",
+    "questionNumber": 85,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The study of right and wrong in human endeavours is called ______",
+    "questionGujarati": "માનવ પ્રયત્નો ખોટાના અધ્યયનને ________ કહેવામાં આવે છે",
+    "options": {
+      "A": {
+        "english": "motivation",
+        "gujarati": "પ્રેરણા"
+      },
+      "B": {
+        "english": "goal",
+        "gujarati": "ધ્યેય"
+      },
+      "C": {
+        "english": "ethics",
+        "gujarati": "નીતિશાસ્ત્ર"
+      },
+      "D": {
+        "english": "self awareness",
+        "gujarati": "સ્વ જાગૃતિ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_086",
+    "questionNumber": 86,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What should come next after \"selecting the solution\" in problem solving proces",
+    "questionGujarati": "કરવાની પ્રક્રિયામાં \"સમાધાન પસંદ કર્યા પછી આગળ શું આવવું જોઈએ?",
+    "options": {
+      "A": {
+        "english": "Look for alternate",
+        "gujarati": "વિકલ્પ માટે જુઓ"
+      },
+      "B": {
+        "english": "Root cause analysis",
+        "gujarati": "મૂળ કારણોનું પૃથ્થકરણ"
+      },
+      "C": {
+        "english": "Identify the problem",
+        "gujarati": "સમસ્યા ઓળખો"
+      },
+      "D": {
+        "english": "Implement the solution",
+        "gujarati": "ઉકેલનો અમલ કરો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_087",
+    "questionNumber": 87,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is 3P's of public speaking? 3P",
+    "questionGujarati": "કયું એક જાહેરમાં બોલવાનાછે?",
+    "options": {
+      "A": {
+        "english": "Perfection, Performance, Painstaking",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Possess, Present, Practice",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Prepare, Practice, Perform",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Publish, Pleasant, Perfect",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_088",
+    "questionNumber": 88,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a \"Do's\" for interview etiquette?",
+    "questionGujarati": "કયું એક ઇન્ટરવ્યુ શિષ્ટાચાર કહેવાય છે",
+    "options": {
+      "A": {
+        "english": "Excessive gesture",
+        "gujarati": "અતિશય હાવભાવ"
+      },
+      "B": {
+        "english": "Nervousness",
+        "gujarati": "ગભરાટ"
+      },
+      "C": {
+        "english": "Informal dress",
+        "gujarati": "અનૌપચારિક પોશાક"
+      },
+      "D": {
+        "english": "Calm approach",
+        "gujarati": "શાંત અભિગમ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_089",
+    "questionNumber": 89,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a \"don't\" in interview etiquette?",
+    "questionGujarati": "કયું એક ઇન્ટરવ્યુ શિષ્ટાચાર નથી",
+    "options": {
+      "A": {
+        "english": "Dress appropriately",
+        "gujarati": "યોગ્ય રીતે પોશાક પહેરો"
+      },
+      "B": {
+        "english": "Lie about your abilities to get job",
+        "gujarati": "નોકરી મેળવવા માટે તમારી ક્ષમતાઓ વિશે જૂઠું બોલો."
+      },
+      "C": {
+        "english": "Proper eye contact",
+        "gujarati": "આંખનો યોગ્ય સંપર્ક"
+      },
+      "D": {
+        "english": "Be confident",
+        "gujarati": "આત્મવિશ્વાસ રાખો"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_090",
+    "questionNumber": 90,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a barrier to speaking?",
+    "questionGujarati": "જે બોલવામાં અવરોધ છે?",
+    "options": {
+      "A": {
+        "english": "Lack of time",
+        "gujarati": "સમયની અછત"
+      },
+      "B": {
+        "english": "Poor listening",
+        "gujarati": "નબળું શ્રવણ"
+      },
+      "C": {
+        "english": "Nervousness",
+        "gujarati": "ગભરાટ"
+      },
+      "D": {
+        "english": "Reluctant to read",
+        "gujarati": "વાંચવા માટે અનિચ્છાવાળું"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_091",
+    "questionNumber": 91,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a Do's in interview etiquette?",
+    "questionGujarati": "કયું એક ઇન્ટરવ્યુ શિષ્ટાચાર કહેવાય છે",
+    "options": {
+      "A": {
+        "english": "Be confident",
+        "gujarati": "આત્મવિશ્વાસ રાખો"
+      },
+      "B": {
+        "english": "Too excessive in gesture",
+        "gujarati": "હાવભાવમાં અતિશય વધારો"
+      },
+      "C": {
+        "english": "Dress too casually",
+        "gujarati": "આકસ્મિક રીતે પોશાક પહેરો"
+      },
+      "D": {
+        "english": "Lie about abilities to get job",
+        "gujarati": "નોકરી મેળવવા માટે ક્ષમતાઓ વિશે જૂઠું બોલો"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_092",
+    "questionNumber": 92,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a good communication?",
+    "questionGujarati": "કયો એક સારો સંપર્ક છે?",
+    "options": {
+      "A": {
+        "english": "Message is clear and direct",
+        "gujarati": "સંદેશ સ્પષ્ટ અને સીધો છે"
+      },
+      "B": {
+        "english": "Receiver doesn't listen to sender",
+        "gujarati": "પ્રાપ્તકર્તા પ્રેષકને સાંભળતો નથી"
+      },
+      "C": {
+        "english": "Sender attacks receiver",
+        "gujarati": "પ્રેષક પ્રાપ્તકર્તા પર હુમલો કરે છે"
+      },
+      "D": {
+        "english": "Message is ambiguous",
+        "gujarati": "સંદેશ અસ્પષ્ટ છે"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_093",
+    "questionNumber": 93,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is considered to be a good communication?",
+    "questionGujarati": "કયું એક સારો સંપર્ક માનવા",
+    "options": {
+      "A": {
+        "english": "Sender attacks receiver",
+        "gujarati": "પ્રેષક પ્રાપ્તકર્તા પર હુમલો કરે છે"
+      },
+      "B": {
+        "english": "Receiver doesn't listen to sender",
+        "gujarati": "પ્રાપ્તકર્તા પ્રેષકને સાંભળતો નથી"
+      },
+      "C": {
+        "english": "Sender is positive towards receiver",
+        "gujarati": "પ્રેષક પ્રાપ્તકર્તા તરફ સકારાત્મક છે"
+      },
+      "D": {
+        "english": "Message is ambiguous",
+        "gujarati": "સંદેશ અસ્પષ્ટ છે"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_094",
+    "questionNumber": 94,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is considered to be a poor communication?",
+    "questionGujarati": "કયું એક નબળું સંપર્ક માનવા",
+    "options": {
+      "A": {
+        "english": "Sender is positive towards receiver",
+        "gujarati": "પ્રેષક પ્રાપ્તકર્તા તરફ સકારાત્મક છે"
+      },
+      "B": {
+        "english": "Message is clear and direct",
+        "gujarati": "સંદેશ સ્પષ્ટ અને સીધો છે"
+      },
+      "C": {
+        "english": "Receiver is open to listen",
+        "gujarati": "પ્રાપ્તકર્તા સાંભળવા માટે તૈયાર છે"
+      },
+      "D": {
+        "english": "Message is ambiguous",
+        "gujarati": "સંદેશ અસ્પષ્ટ છે"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_095",
+    "questionNumber": 95,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT a benefit of oral communication?",
+    "questionGujarati": "કયું એક મૌખિક સંદેશાવ્યવહા",
+    "options": {
+      "A": {
+        "english": "It is quick",
+        "gujarati": "તે ઝડપી છે"
+      },
+      "B": {
+        "english": "It is for record",
+        "gujarati": "તે રેકોર્ડ માટે છે."
+      },
+      "C": {
+        "english": "It is direct",
+        "gujarati": "તે સીધો છે"
+      },
+      "D": {
+        "english": "Feedback is immediate",
+        "gujarati": "પ્રતિસાદ તાત્કાલિક છે"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_096",
+    "questionNumber": 96,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT a part of Triple 'A' listening? 'A'",
+    "questionGujarati": "કયું એક ટ્રિપલશ્રવણનો ભાગ ન",
+    "options": {
+      "A": {
+        "english": "Attention",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Anxiety",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Adjustment",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Attitude",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_097",
+    "questionNumber": 97,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT an article?",
+    "questionGujarati": "કયું એક આર્ટીકલ નથી?",
+    "options": {
+      "A": {
+        "english": "in",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "an",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "the",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "a",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_098",
+    "questionNumber": 98,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT an element of 3P's of public speaking?",
+    "questionGujarati": "કયું એક જાહેર ભાષાનું 3",
+    "options": {
+      "A": {
+        "english": "Prepare",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Posses",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Perform",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Practice",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_099",
+    "questionNumber": 99,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT an essential characteristic to achieve success?",
+    "questionGujarati": "સફળતા પ્રાપ્ત કર આવશ્યક લાક્ષણિકતા નથી?",
+    "options": {
+      "A": {
+        "english": "Commitment",
+        "gujarati": "પ્રતિબદ્ધતા"
+      },
+      "B": {
+        "english": "Integrity",
+        "gujarati": "અખંડીતતા"
+      },
+      "C": {
+        "english": "Confidence",
+        "gujarati": "આત્મવિશ્વાસ"
+      },
+      "D": {
+        "english": "Unethical work",
+        "gujarati": "અનૈતિક કાર્ય"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_100",
+    "questionNumber": 100,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT the outcome of positive attitude?",
+    "questionGujarati": "કયું એક સકારાત્મક વલણનું પ",
+    "options": {
+      "A": {
+        "english": "Boredom",
+        "gujarati": "કંટાળો"
+      },
+      "B": {
+        "english": "Creativity",
+        "gujarati": "સર્જનાત્મકતા"
+      },
+      "C": {
+        "english": "Enthusiasm",
+        "gujarati": "ઉત્સાહ"
+      },
+      "D": {
+        "english": "Problem solving attitude",
+        "gujarati": "સમસ્યા હલ કરવાની વલણ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_101",
+    "questionNumber": 101,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is the latest and effective means of modern communication?",
+    "questionGujarati": "આધુનિ સંદેશાવ્યવહારનું નવીનતમ અને અસરકારક માધ્યમ કયું છે?",
+    "options": {
+      "A": {
+        "english": "Fax",
+        "gujarati": "ફેક્સ"
+      },
+      "B": {
+        "english": "Electronic mail",
+        "gujarati": "ઈ-મેઈલ"
+      },
+      "C": {
+        "english": "Postal mail",
+        "gujarati": "ટપાલ"
+      },
+      "D": {
+        "english": "Message through TV",
+        "gujarati": "ટીવી દ્વારા સંદેશ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_102",
+    "questionNumber": 102,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "An angry person's body language will be?",
+    "questionGujarati": "ગુસ્સાવાળા વ્યક્તિ ની બોડી લેંગ્વેજ કેવી",
+    "options": {
+      "A": {
+        "english": "Aggressive",
+        "gujarati": "આક્રમક"
+      },
+      "B": {
+        "english": "Friendly",
+        "gujarati": "મૈત્રીપૂર્ણ"
+      },
+      "C": {
+        "english": "Relaxed and soothing",
+        "gujarati": "હળવાશ અને સુખદાયક"
+      },
+      "D": {
+        "english": "Calm",
+        "gujarati": "શાંત"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_103",
+    "questionNumber": 103,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A good way to respond to the question 'Shall we start the discussion?' is _____ 'Shall we start the discussion?' is______",
+    "questionGujarati": "જવાબ આપવાની સારી રીત",
+    "options": {
+      "A": {
+        "english": "To conclude",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Yes, let's start.",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "To sum up",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "But, don't you think?",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_104",
+    "questionNumber": 104,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "When you send your resume through email, you are sending it in the form of _",
+    "questionGujarati": "તમે તમારો બાયોડેટા ઇમેલ દ્વારા મોકલો છો, ત્યારે તમે તેને ______ના રૂપમાં મોકલો છો.",
+    "options": {
+      "A": {
+        "english": "marked text",
+        "gujarati": "ચિહ્નિત ટેકસ્ટ"
+      },
+      "B": {
+        "english": "attachment",
+        "gujarati": "જોડાણ"
+      },
+      "C": {
+        "english": "drive",
+        "gujarati": "વાહન"
+      },
+      "D": {
+        "english": "cookie advertisement",
+        "gujarati": "કૂકી જાહેરાત"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_105",
+    "questionNumber": 105,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "When you speak to a person, you need to_______",
+    "questionGujarati": "જ્યારે તમે કોઈ વ્યક્તિ સાથે વાત જરૂર_______છે.",
+    "options": {
+      "A": {
+        "english": "Look away from the person",
+        "gujarati": "વ્યક્તિ થી દૂર જુઓ"
+      },
+      "B": {
+        "english": "Look at the person in a friendly manner",
+        "gujarati": "વ્યક્તિ ને મૈત્રીપૂર્ણ રીતે જુઓ"
+      },
+      "C": {
+        "english": "Look at the floor",
+        "gujarati": "ફ્લોર પર જુઓ"
+      },
+      "D": {
+        "english": "Stare at the person",
+        "gujarati": "વ્યક્તિ તરફ જુઓ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_106",
+    "questionNumber": 106,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one of these phrases is not related to a telephone call?",
+    "questionGujarati": "આમાંથી કયો શબ્ ટેલિફોન કૉલ સાથે સંબંધિત નથી?",
+    "options": {
+      "A": {
+        "english": "Hold on",
+        "gujarati": "રાહ જુઓ"
+      },
+      "B": {
+        "english": "Make up",
+        "gujarati": "મેક અપ"
+      },
+      "C": {
+        "english": "Call back",
+        "gujarati": "પાછા કૉલ કરો"
+      },
+      "D": {
+        "english": "Pick up",
+        "gujarati": "ઉપાડો"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_107",
+    "questionNumber": 107,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of these is not an online job search platform?",
+    "questionGujarati": "આમાંથી કયું ઓનલાઈન જો નથી?",
+    "options": {
+      "A": {
+        "english": "LinkedIn",
+        "gujarati": "લિંક્ડઇન"
+      },
+      "B": {
+        "english": "Glassdoor",
+        "gujarati": "કાંચ નો દરવાજો"
+      },
+      "C": {
+        "english": "Indeed",
+        "gujarati": "ખરેખર"
+      },
+      "D": {
+        "english": "Snapchat",
+        "gujarati": "સ્નેપચેટ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_108",
+    "questionNumber": 108,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "How do successful people handle failure?",
+    "questionGujarati": "સફળ લોકો નિષ્ફળતાને કેવી રીતે હેન્ડલ",
+    "options": {
+      "A": {
+        "english": "They give up their ambitions",
+        "gujarati": "તેઓ તેમની મહત્વાકાંક્ષાઓ છોડી દે છે."
+      },
+      "B": {
+        "english": "They blame others",
+        "gujarati": "તેઓ બીજાઓને દોષ આપે છે."
+      },
+      "C": {
+        "english": "They learn from their mistakes",
+        "gujarati": "તેઓ તેમની ભૂલોમાંથી શીખે છે."
+      },
+      "D": {
+        "english": "They get demotivated",
+        "gujarati": "તેઓ નિરાશ થઈ જાય છે."
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_109",
+    "questionNumber": 109,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Gender stereotypes can be ______",
+    "questionGujarati": "લિંગ સ્ટીરિયોટાઇપ્સ ______ હોઈ શકે છે.",
+    "options": {
+      "A": {
+        "english": "cheerful",
+        "gujarati": "ખુશખુશાલ"
+      },
+      "B": {
+        "english": "personality development",
+        "gujarati": "વ્યક્તિ ત્વ વિકાસ"
+      },
+      "C": {
+        "english": "harmful and hurtful",
+        "gujarati": "હાનિકારક અને નુકસાનકારક"
+      },
+      "D": {
+        "english": "playful",
+        "gujarati": "રમતિયાળ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_110",
+    "questionNumber": 110,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Women are soft-spoken and forgiving ____",
+    "questionGujarati": "સ્ત્રીઓ મૃદુભાષી અને ક્ષમાશીલ હોય છે",
+    "options": {
+      "A": {
+        "english": "always true",
+        "gujarati": "હમેંશા સાચું"
+      },
+      "B": {
+        "english": "sometimes",
+        "gujarati": "ક્યારેક"
+      },
+      "C": {
+        "english": "gender stereotype",
+        "gujarati": "લિંગ સ્ટીરિયોટાઇપ્સ"
+      },
+      "D": {
+        "english": "always false",
+        "gujarati": "હંમેશા ખોટું"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_111",
+    "questionNumber": 111,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Someone is treated differently on their skin colour, income _______",
+    "questionGujarati": "કોઈની ત્વચા પર અલગ રીતે વ્યવહાર કરવામાં આવે છે ________",
+    "options": {
+      "A": {
+        "english": "discrimination",
+        "gujarati": "ભેદભાવ"
+      },
+      "B": {
+        "english": "correct",
+        "gujarati": "યોગ્ય"
+      },
+      "C": {
+        "english": "nature",
+        "gujarati": "પ્રકૃતિ"
+      },
+      "D": {
+        "english": "unity",
+        "gujarati": "એકતા"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_112",
+    "questionNumber": 112,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Same situation people should be treated in the same way ______",
+    "questionGujarati": "સમાન પરિસ્થિ સાથે સમાન રીતે વ્યવહાર કરવો જોઈએ ________",
+    "options": {
+      "A": {
+        "english": "unity",
+        "gujarati": "એકતા"
+      },
+      "B": {
+        "english": "status",
+        "gujarati": "દરજ્જો"
+      },
+      "C": {
+        "english": "equality",
+        "gujarati": "સમાનતા"
+      },
+      "D": {
+        "english": "society",
+        "gujarati": "સમાજ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_113",
+    "questionNumber": 113,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Something is made of different types of units _____",
+    "questionGujarati": "કંઈક વિવિધ પ્રકારના એકમોથી _______",
+    "options": {
+      "A": {
+        "english": "society",
+        "gujarati": "સમાજ"
+      },
+      "B": {
+        "english": "unity",
+        "gujarati": "એકતા"
+      },
+      "C": {
+        "english": "equality",
+        "gujarati": "સમાનતા"
+      },
+      "D": {
+        "english": "diversity",
+        "gujarati": "વિવિધતા"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_114",
+    "questionNumber": 114,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The way money is saved, spent and invested ________",
+    "questionGujarati": "પૈસાની બચત, ખર્ચ અને રો રીત _______",
+    "options": {
+      "A": {
+        "english": "financial literacy",
+        "gujarati": "નાણાકીય સાક્ષરતા"
+      },
+      "B": {
+        "english": "income",
+        "gujarati": "આવક"
+      },
+      "C": {
+        "english": "banking",
+        "gujarati": "બેંકિંગ"
+      },
+      "D": {
+        "english": "salary",
+        "gujarati": "પગાર"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_115",
+    "questionNumber": 115,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Debit card will have how many digit numbers ___",
+    "questionGujarati": "ડેબિટ કાર્ડમાં કેટલા આંકડાનો નં",
+    "options": {
+      "A": {
+        "english": "14",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "16",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "18",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "12",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_116",
+    "questionNumber": 116,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "PIN is _______ PIN ______",
+    "questionGujarati": "છે.",
+    "options": {
+      "A": {
+        "english": "Professional Identification Number",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Personal Income Number",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Personal Identification Number",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Professional Income Number",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_117",
+    "questionNumber": 117,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which is not the online payment App?",
+    "questionGujarati": "કઈ ઓનલાઈન પેમેન્ટ એપ નથી?",
+    "options": {
+      "A": {
+        "english": "PhonePe",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Google Pay",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "India Pay",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Paytm",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_118",
+    "questionNumber": 118,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "RTI is ____ RTI ___",
+    "questionGujarati": "છે.",
+    "options": {
+      "A": {
+        "english": "Right To Information",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ready To Information",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Right Tern Information",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Read To Information",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_119",
+    "questionNumber": 119,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "1 Byte = ______ 1",
+    "questionGujarati": "બાઇટ = ______",
+    "options": {
+      "A": {
+        "english": "4 bits 4",
+        "gujarati": "બિટ્સ"
+      },
+      "B": {
+        "english": "2 bits 2",
+        "gujarati": "બિટ્સ"
+      },
+      "C": {
+        "english": "16 bits 16",
+        "gujarati": "બિટ્સ"
+      },
+      "D": {
+        "english": "8 bits 8",
+        "gujarati": "બિટ્સ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_120",
+    "questionNumber": 120,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A computer system consists of _______",
+    "questionGujarati": "કમ્પ્યુટર સિસ્ટમમાં ______ નો સમાવેશ થા",
+    "options": {
+      "A": {
+        "english": "software and program",
+        "gujarati": "સોફ્ટવેર અને પ્રોગ્રામ"
+      },
+      "B": {
+        "english": "mouse and keyboard",
+        "gujarati": "માઉસ અને કીબોર્ડ"
+      },
+      "C": {
+        "english": "circuit diagram",
+        "gujarati": "પરિપથ આકૃતિ"
+      },
+      "D": {
+        "english": "hardware and software",
+        "gujarati": "હાર્ડવેર અને સોફ્ટવેર"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_121",
+    "questionNumber": 121,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A program that infects other program by modifying them is called ______",
+    "questionGujarati": "એક પ્રો પ્રોગ્રામમાં ફેરફાર કરીને ચેપ લગાડે છે તેને ______ કહેવામાં આવે છે",
+    "options": {
+      "A": {
+        "english": "antivirus",
+        "gujarati": "એન્ટીવાયરસ"
+      },
+      "B": {
+        "english": "web page",
+        "gujarati": "веબ પૃષ્ઠ"
+      },
+      "C": {
+        "english": "note pad",
+        "gujarati": "નોટપેડ"
+      },
+      "D": {
+        "english": "virus",
+        "gujarati": "વાયરસ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_122",
+    "questionNumber": 122,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A software application used to enable computer users to locate and access we called _____",
+    "questionGujarati": "કઈ કમ્પ્યુટર સોફ્ટવેર એપ્લિકેશનન. વપરાશકર્તાઓને વેબ પૃષ્ઠ શોધવા અને પ્રવે સક્ષમ કરવા માટે _____ ઉપયોગમાં આવતી હોય છે",
+    "options": {
+      "A": {
+        "english": "email",
+        "gujarati": "ઇમેઇલ"
+      },
+      "B": {
+        "english": "web browser",
+        "gujarati": "વેબ બ્રાઉઝર"
+      },
+      "C": {
+        "english": "web server",
+        "gujarati": "વેબ સર્વર"
+      },
+      "D": {
+        "english": "website",
+        "gujarati": "વેબ સાઇટ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_123",
+    "questionNumber": 123,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "An illegal activity committed on the internet is called ____",
+    "questionGujarati": "ઇન્ટરનેટ પર થતી ગેર પ્રવૃત્તિને ______ કહેવામાં આવે છે.",
+    "options": {
+      "A": {
+        "english": "social networking",
+        "gujarati": "સોશિયલ નેટવર્કિંગ"
+      },
+      "B": {
+        "english": "cyber crime",
+        "gujarati": "સાયબર ક્રાઇમ"
+      },
+      "C": {
+        "english": "search engine",
+        "gujarati": "સર્ચ એંજિન"
+      },
+      "D": {
+        "english": "virus",
+        "gujarati": "વાયરસ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_124",
+    "questionNumber": 124,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Computer network that spans a regional, national or global area is called ____",
+    "questionGujarati": "રાષ્ટ્રીય અથવા વૈશ્વિ ક ક્ષેત્રમાં ફેલાયેલ કમ્પ્યુટર નેટવર્કને ____ કહેવામાં આવે છે",
+    "options": {
+      "A": {
+        "english": "LAN",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "WAN",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "MAN",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "CAN",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_125",
+    "questionNumber": 125,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "CPU consists of _____ CPU",
+    "questionGujarati": "માં _____ હોય છે",
+    "options": {
+      "A": {
+        "english": "Control unit and ALU ALU",
+        "gujarati": "કન્ટ્રોલ્ યુનિટ અને"
+      },
+      "B": {
+        "english": "Storage device and ALU ALU",
+        "gujarati": "સ્ટોરેજ ડિવાઇસ અને"
+      },
+      "C": {
+        "english": "Input device and control unit",
+        "gujarati": "ઇનપુટ ડિવાઇસ અને કંટ્રોલ યુનિટ"
+      },
+      "D": {
+        "english": "Input and output devices",
+        "gujarati": "ઇનપુટ અને આઉટપુટ ડિવાઇસ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_126",
+    "questionNumber": 126,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "CPU stands for _______ CPU",
+    "questionGujarati": "એટલે ______",
+    "options": {
+      "A": {
+        "english": "Central Progress Unit",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Central Planning Unit",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Central Programming Unit",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Central Processing Unit",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_127",
+    "questionNumber": 127,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "For short distance, which network type should be used?",
+    "questionGujarati": "ટૂંકા અંતર માટે, કયા નેટ ઉપયોગ કરવો જોઈએ?",
+    "options": {
+      "A": {
+        "english": "CAN",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "MAN",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "WAN",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "LAN",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_128",
+    "questionNumber": 128,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "an email, where will you add the recipient email address whom you want to se of an email?",
+    "questionGujarati": "ઇમેઇલમાં, તમે પ્રાપ્તકર્તાનો ઇમેઇલ સરનામું ક્યાં ઉમેરશો, જેમને તમે ઇમેઇલની માંગો છો?",
+    "options": {
+      "A": {
+        "english": "To",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "CC",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Subject",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Bcc",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_129",
+    "questionNumber": 129,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In Excel, the intersection of a row and column is called a _____",
+    "questionGujarati": "એક્સેલમાં, એક પં સ્તંભના આંતરછેદને _____ કહેવામાં આવે છે",
+    "options": {
+      "A": {
+        "english": "square",
+        "gujarati": "ચોરસ"
+      },
+      "B": {
+        "english": "cell",
+        "gujarati": "સેલ"
+      },
+      "C": {
+        "english": "worksheet",
+        "gujarati": "વર્કશીટ"
+      },
+      "D": {
+        "english": "label",
+        "gujarati": "લેબલ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_130",
+    "questionNumber": 130,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In MS Excel, collection of work sheet is known as ________ MS",
+    "questionGujarati": "એક્સેલમાં, વર્કશી _____ તરીકે ઓળખાય છે",
+    "options": {
+      "A": {
+        "english": "sheet work",
+        "gujarati": "શીટ વર્ક"
+      },
+      "B": {
+        "english": "workbook",
+        "gujarati": "વર્ક બુક"
+      },
+      "C": {
+        "english": "worksheet",
+        "gujarati": "વર્ક શીટ"
+      },
+      "D": {
+        "english": "excel book",
+        "gujarati": "એકસેલ બુક"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_131",
+    "questionNumber": 131,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In MS Excel, to insert a formula in cell, we must begin the entry with an operat",
+    "questionGujarati": "એકસેલમાં, કોષમાં કોઈ સૂત્ર દાખલ કરવા માટે, આપણે _______ ઓપરેટરથી એન્ટ્રી શરૂ કરવી",
+    "options": {
+      "A": {
+        "english": "@",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "$",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "#",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "=",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_132",
+    "questionNumber": 132,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In MS Paint, which extension is not supported ________",
+    "questionGujarati": "એમએસ પેઇન્ટ દ્વારા કયું સપોર્ટેડ નથી?",
+    "options": {
+      "A": {
+        "english": ".gif",
+        "gujarati": ""
+      },
+      "B": {
+        "english": ".png",
+        "gujarati": ""
+      },
+      "C": {
+        "english": ".jpeg",
+        "gujarati": ""
+      },
+      "D": {
+        "english": ".doc",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_133",
+    "questionNumber": 133,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In which orientation, the text is printed length wise?",
+    "questionGujarati": "કયા અભિગમમાં લખાણ લંબા છાપવામાં આવે છે?",
+    "options": {
+      "A": {
+        "english": "Landscape",
+        "gujarati": "લેન્ડસ્કેપ"
+      },
+      "B": {
+        "english": "Width",
+        "gujarati": "પહોળાઈ"
+      },
+      "C": {
+        "english": "Margin",
+        "gujarati": "માર્જિન"
+      },
+      "D": {
+        "english": "Portrait",
+        "gujarati": "પોટ્રેટ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_134",
+    "questionNumber": 134,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In which orientation, the text is printed width wise?",
+    "questionGujarati": "કયા અભિગમમાં, લખાણ પહો છાપવામાં આવે છે?",
+    "options": {
+      "A": {
+        "english": "Portrait",
+        "gujarati": "પોટ્રેટ"
+      },
+      "B": {
+        "english": "Width",
+        "gujarati": "પહોળાઈ"
+      },
+      "C": {
+        "english": "Landscape",
+        "gujarati": "લેન્ડસ્કેપ"
+      },
+      "D": {
+        "english": "Margin",
+        "gujarati": "માર્જિન"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_135",
+    "questionNumber": 135,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Spread sheets are saved with extension ______",
+    "questionGujarati": "સ્પ્રેડ શીટ્સ કયા એસ્ટેંશન સાથે સા છે",
+    "options": {
+      "A": {
+        "english": ".xls",
+        "gujarati": ""
+      },
+      "B": {
+        "english": ".doc",
+        "gujarati": ""
+      },
+      "C": {
+        "english": ".pdf",
+        "gujarati": ""
+      },
+      "D": {
+        "english": ".mp3",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_136",
+    "questionNumber": 136,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The expansion of LAN is ______ LAN",
+    "questionGujarati": "નું વિસ્તરણ ______ છે.",
+    "options": {
+      "A": {
+        "english": "Legal Area Network",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Local Area Network",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Logical Area Network",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Local Area Name",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_137",
+    "questionNumber": 137,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The expansion of RAM is ______ RAM",
+    "questionGujarati": "નું વિસ્તરણ ______ છે.",
+    "options": {
+      "A": {
+        "english": "Read Octet Machine",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Random Access Machine",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Read Access Memory",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Random Access Memory",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_138",
+    "questionNumber": 138,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The expansion of ROM is ______ ROM",
+    "questionGujarati": "નું વિસ્તરણ ______ છે.",
+    "options": {
+      "A": {
+        "english": "Read Only Memory",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Rewrite Octet Machine",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Random Only Memory",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Read Octet Machine",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_139",
+    "questionNumber": 139,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The expansion of WAN is ______ WAN",
+    "questionGujarati": "નું વિસ્તરણ ______ છે.",
+    "options": {
+      "A": {
+        "english": "Web Assigned Name",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Wide Area Name",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Wide Area Network",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Web Aided Network",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_140",
+    "questionNumber": 140,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What does 'ASAP' stand for, in SMS language? SMS , 'ASAP'",
+    "questionGujarati": "ભાષામાંએટલે શું?",
+    "options": {
+      "A": {
+        "english": "As Soon As Probable",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "As Silent As Probable",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "As Soon As Possible",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "As Simple As Possible",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_141",
+    "questionNumber": 141,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is a shortcut key for \"Copy\" command? \"COPY\"",
+    "questionGujarati": "આદેશ માટે શોર્ટકટ કી કઇ",
+    "options": {
+      "A": {
+        "english": "Ctrl + A",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ctrl + C",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Ctrl + V",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Ctrl + X",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_142",
+    "questionNumber": 142,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is a shortcut key for \"cut\" command? \"CUT\"",
+    "questionGujarati": "આદેશ માટે શોર્ટકટ કી કઇ છે?",
+    "options": {
+      "A": {
+        "english": "Ctrl + X",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ctrl + C",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Ctrl+A",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Ctrl + V",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_143",
+    "questionNumber": 143,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is a shortcut key for \"select all\" command? \"select all\"",
+    "questionGujarati": "આદેશ માટે શોર્ટકટ",
+    "options": {
+      "A": {
+        "english": "Ctrl + C",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ctrl + V",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Ctrl + A",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Ctrl + X",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_144",
+    "questionNumber": 144,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is shortcut key for \"Paste\" command? \"PASTE\"",
+    "questionGujarati": "આદેશ માટે શોર્ટકટ કી કઇ",
+    "options": {
+      "A": {
+        "english": "Ctrl + C",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ctrl + A",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Ctrl + X",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Ctrl + V",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_145",
+    "questionNumber": 145,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is the cell address of 4th row and 4th column?",
+    "questionGujarati": "ચોતી પંક્તિ અને ચોથા સ્તંભ સરનામું શું છે?",
+    "options": {
+      "A": {
+        "english": "D4",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "4D",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "E4",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "B4",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_146",
+    "questionNumber": 146,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is the default name of newly created folder in windows?",
+    "questionGujarati": "વિડોઝમાં નવા બ મૂળભૂત નામ શું છે?",
+    "options": {
+      "A": {
+        "english": "New folder",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "New",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Folder",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Blank",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_147",
+    "questionNumber": 147,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is the expansion of \"FYI\" SMS? \"FYI\" SMS",
+    "questionGujarati": "નું વિસ્તરણ શું છે?",
+    "options": {
+      "A": {
+        "english": "For Your Identification",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "For Your Innocence",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "For Your Information",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "For Your Internet",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_148",
+    "questionNumber": 148,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Where all deleted files will be stored?",
+    "questionGujarati": "બધી ડિલીટ કરી નાખેલી ફાઇલો ક્યાં સંગ્રહિ",
+    "options": {
+      "A": {
+        "english": "Official folder",
+        "gujarati": "ઓફિસિયલ ફોલ્ડર"
+      },
+      "B": {
+        "english": "Personal folder",
+        "gujarati": "પર્સનલ ફોલ્ડર"
+      },
+      "C": {
+        "english": "CD",
+        "gujarati": "સી.ડી."
+      },
+      "D": {
+        "english": "Recycle bin",
+        "gujarati": "રીસાયકલ બિન"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_149",
+    "questionNumber": 149,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which device is used to connect telephone line to a PC? PC",
+    "questionGujarati": "સાથે ટેલિફોન લાઇન માટે કયા ઉપકરણનો ઉપયોગ થાય છે?",
+    "options": {
+      "A": {
+        "english": "Modem",
+        "gujarati": "મોડેમ"
+      },
+      "B": {
+        "english": "Hard disk",
+        "gujarati": "હાર્ડ ડિસ્ક"
+      },
+      "C": {
+        "english": "Printer",
+        "gujarati": "પ્રિન્ટર"
+      },
+      "D": {
+        "english": "Monitor",
+        "gujarati": "મોનીટર"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_150",
+    "questionNumber": 150,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a cyber crime?",
+    "questionGujarati": "કયો સાયબર ક્રાઇમ છે?",
+    "options": {
+      "A": {
+        "english": "Online gambling",
+        "gujarati": "ઓનલાઈન જુગાર"
+      },
+      "B": {
+        "english": "Online purchasing",
+        "gujarati": "ઓનલાઇન ખરીદી"
+      },
+      "C": {
+        "english": "Chatting with friends",
+        "gujarati": "મિત્રો સાથે ગપસપ"
+      },
+      "D": {
+        "english": "Sending email",
+        "gujarati": "ઈ - મેલ મોકલો"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_151",
+    "questionNumber": 151,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a file management tool that comes with windows?",
+    "questionGujarati": "વિડોઝ સાથે આ મેનેજમેન્ટ ટૂલ કયું છે?",
+    "options": {
+      "A": {
+        "english": "Control panel",
+        "gujarati": "કંટ્રોલ પેનલ"
+      },
+      "B": {
+        "english": "Notepad",
+        "gujarati": "નોટપેડ"
+      },
+      "C": {
+        "english": "Desktop",
+        "gujarati": "ડેસ્કટોપ"
+      },
+      "D": {
+        "english": "Window explorer",
+        "gujarati": "વિન્ડો એક્સપ્લોરર"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_152",
+    "questionNumber": 152,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a search engine?",
+    "questionGujarati": "સર્ચ એન્જિન કયું છે?",
+    "options": {
+      "A": {
+        "english": "Flicker",
+        "gujarati": "ફિલકર"
+      },
+      "B": {
+        "english": "Hotmail",
+        "gujarati": "હોટમેલ"
+      },
+      "C": {
+        "english": "Face book",
+        "gujarati": "ફેસબુક"
+      },
+      "D": {
+        "english": "Google",
+        "gujarati": "ગૂગલ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_153",
+    "questionNumber": 153,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a social networking site?",
+    "questionGujarati": "સોશિયલ નેટવર્કિંગ સાઇટ કઈ છે?",
+    "options": {
+      "A": {
+        "english": "Outlook express",
+        "gujarati": "આઉટલુક એકસપ્રેસ"
+      },
+      "B": {
+        "english": "Face book",
+        "gujarati": "ફેસબુક"
+      },
+      "C": {
+        "english": "Mozilla",
+        "gujarati": "મોઝિલા"
+      },
+      "D": {
+        "english": "Lotus notes",
+        "gujarati": "લોટસ નોટ્સ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_154",
+    "questionNumber": 154,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a web browser?",
+    "questionGujarati": "વેબ બ્રાઉઝર કયું છે?",
+    "options": {
+      "A": {
+        "english": "Internet explorer",
+        "gujarati": "ઇન્ટરનેટ એક્સપ્લોરર"
+      },
+      "B": {
+        "english": "Outlook express",
+        "gujarati": "આઉટલુક એકસપ્રેસ"
+      },
+      "C": {
+        "english": "Face book",
+        "gujarati": "ફેસબુક"
+      },
+      "D": {
+        "english": "Hot mail",
+        "gujarati": "હોટમેલ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_155",
+    "questionNumber": 155,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is an input device?",
+    "questionGujarati": "ઇનપુટ ડિવાઇસ કયું છે?",
+    "options": {
+      "A": {
+        "english": "Printer",
+        "gujarati": "પ્રિન્ટર"
+      },
+      "B": {
+        "english": "Speaker",
+        "gujarati": "સ્પીકર"
+      },
+      "C": {
+        "english": "Joystick",
+        "gujarati": "જોયસ્ટિક"
+      },
+      "D": {
+        "english": "Monitor",
+        "gujarati": "મોનિટર"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_156",
+    "questionNumber": 156,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is an output device of the computer?",
+    "questionGujarati": "કમ્પ્યુટરનું આઉટપુટ ડિવાઇસ કયું",
+    "options": {
+      "A": {
+        "english": "Mouse",
+        "gujarati": "માઉસ"
+      },
+      "B": {
+        "english": "Keyboard",
+        "gujarati": "કીબોર્ડ"
+      },
+      "C": {
+        "english": "Printer",
+        "gujarati": "પ્રિન્ટર"
+      },
+      "D": {
+        "english": "MIC MIC",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_157",
+    "questionNumber": 157,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT a storage device?",
+    "questionGujarati": "કયું સંગ્રહ ઉપકરણ નથી?",
+    "options": {
+      "A": {
+        "english": "Memory card",
+        "gujarati": "મેમરી કાર્ડ"
+      },
+      "B": {
+        "english": "Video tape",
+        "gujarati": "વિડિઓ ટેપ"
+      },
+      "C": {
+        "english": "Printer",
+        "gujarati": "પ્રિન્ટર"
+      },
+      "D": {
+        "english": "USB flash drive",
+        "gujarati": "યુએસબી ફ્લેશ ડ્રાઇવ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_158",
+    "questionNumber": 158,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is the disadvantage of social networking sites?",
+    "questionGujarati": "સોશિયલ નેટવર્કિંગ સા ગેરલાભ કયો છે?",
+    "options": {
+      "A": {
+        "english": "Access to information",
+        "gujarati": "માહિતી પ્રવેશ"
+      },
+      "B": {
+        "english": "Online marketing for business",
+        "gujarati": "વ્યવસાય માટે ઓનલાઇન માર્કેટિંગ"
+      },
+      "C": {
+        "english": "Instant communication",
+        "gujarati": "તાત્કાલિક સંદેશાવ્યવહાર"
+      },
+      "D": {
+        "english": "Make addictive",
+        "gujarati": "વ્યસન બનાવો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_159",
+    "questionNumber": 159,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one of the following options shows the synonyms for a word, we type i MS word",
+    "questionGujarati": "નીચે આપેલામાંથી કયા વિકલ્પમાં આપણેમાં શબ્દ લખીએ છીએ તેના સમાનાર્થી બ",
+    "options": {
+      "A": {
+        "english": "Hyperlink",
+        "gujarati": "હાયપરલિન્ક"
+      },
+      "B": {
+        "english": "Spell check",
+        "gujarati": "સ્પેલ ચેક"
+      },
+      "C": {
+        "english": "Thesaurus",
+        "gujarati": "થિસૌરસ"
+      },
+      "D": {
+        "english": "Style",
+        "gujarati": "સ્ટાઈલ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_160",
+    "questionNumber": 160,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "You withdraw Rs.500/- from an ATM. The ATM machine gives out Rs.5000/-. W following would be ethically correct?",
+    "questionGujarati": "તમે એટીએમ માંથી રૂપિયા 500/- ઉપાડો એટીએમ 5000 /-આપે છે. નીચેનામાંથી કયું નૈતિક રીતે યોગ્ય હશે?",
+    "options": {
+      "A": {
+        "english": "Drop the money near ATM",
+        "gujarati": "એટીએમ પાસે પૈસા છોડો"
+      },
+      "B": {
+        "english": "Take the money",
+        "gujarati": "પૈસા લઇ લો"
+      },
+      "C": {
+        "english": "Make a complaint",
+        "gujarati": "ફરિયાદ કરવું"
+      },
+      "D": {
+        "english": "Give the money to the poor",
+        "gujarati": "ગરીબોને પૈસા આપો"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_161",
+    "questionNumber": 161,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "_____ is the brain of the computer. ______",
+    "questionGujarati": "એ કમ્પ્યુટરનું મગજ છે.",
+    "options": {
+      "A": {
+        "english": "Desktop",
+        "gujarati": "ડેસ્કટોપ"
+      },
+      "B": {
+        "english": "Window",
+        "gujarati": "વિન્ડો"
+      },
+      "C": {
+        "english": "Central Processing unit (CPU)",
+        "gujarati": "સેન્ટ્રલ પ્રોસેસિંગ યુનિટ"
+      },
+      "D": {
+        "english": "Keyboard",
+        "gujarati": "કીબોર્ડ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_162",
+    "questionNumber": 162,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which shortcut is used to save a word file in MS-Word? MS-Word",
+    "questionGujarati": "માં વર્ડ ફાઈલ કયો શોર્ટકટ વપરાય છે?",
+    "options": {
+      "A": {
+        "english": "Ctrl + N",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ctrl + B",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Ctrl + S",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Alt + S",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_163",
+    "questionNumber": 163,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which shortcut key is used to underline the main headings of your resume?",
+    "questionGujarati": "તમા મુખ્ય મથાળાને રેખાંકિત કરવા માટે કઈ શોર્ટકટ કીનો ઉપયોગ થાય છે?",
+    "options": {
+      "A": {
+        "english": "Ctrl + U",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Ctrl + X",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Ctrl + L",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Ctrl + B",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_164",
+    "questionNumber": 164,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which function key allows you to rename a file?",
+    "questionGujarati": "કઈ ફંક્શન કી તમને ફાઇલનું નામ મંજૂરી આપે છે?",
+    "options": {
+      "A": {
+        "english": "F2",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "F4",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "F3",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "F1",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_165",
+    "questionNumber": 165,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A wireless technology that connects a laptop to the internet is called_____",
+    "questionGujarati": "લેપ સાથે જોડતી વાયરલેસ ટેકનોલોજીને____ કહેવાય છે.",
+    "options": {
+      "A": {
+        "english": "Bluetooth",
+        "gujarati": "બ્લુટુથ"
+      },
+      "B": {
+        "english": "WiFi",
+        "gujarati": "વાઇફાઈ"
+      },
+      "C": {
+        "english": "Desktop",
+        "gujarati": "ડેસ્કટોપ"
+      },
+      "D": {
+        "english": "Source Network",
+        "gujarati": "સ્ત્રોત નેટવર્ક"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_166",
+    "questionNumber": 166,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "____tab is used to insert charts, graphs, images and page number into a word",
+    "questionGujarati": "ઉપયોગ વર્ડ ફાઇલમાં યાર્ટ, આલેખ, છબીઓ અને પૃષ્ઠ નંબર દાખલ કરવા માટે થાય છે.",
+    "options": {
+      "A": {
+        "english": "Insert tab",
+        "gujarati": "ટેબ દાખલ કરો"
+      },
+      "B": {
+        "english": "Review pane",
+        "gujarati": "સમીક્ષા ફલક"
+      },
+      "C": {
+        "english": "Formatting tab",
+        "gujarati": "ફોર્મેટિંગ ટૅબ"
+      },
+      "D": {
+        "english": "Standard tab",
+        "gujarati": "માનક ટેબ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_167",
+    "questionNumber": 167,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which among the following is not an Online payment application?",
+    "questionGujarati": "નીચેનામાંથી પેમેન્ટ એપ્લિકેશન નથી?",
+    "options": {
+      "A": {
+        "english": "Banking Applications",
+        "gujarati": "બેંકિંગ એપ્લિકેશન્સ"
+      },
+      "B": {
+        "english": "Instagram",
+        "gujarati": "ઇન્સ્ટાગ્રામ"
+      },
+      "C": {
+        "english": "Google Pay",
+        "gujarati": "ગૂગલ પે"
+      },
+      "D": {
+        "english": "BHIM UPI BHIM UPI",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_168",
+    "questionNumber": 168,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "_____ contains one or more worksheets. ____",
+    "questionGujarati": "એક અથવા વધુ કાર્યપત્રકો ધરાવે છે.",
+    "options": {
+      "A": {
+        "english": "Workbook",
+        "gujarati": "વર્કબુક"
+      },
+      "B": {
+        "english": "Document",
+        "gujarati": "દસ્તાવેજ"
+      },
+      "C": {
+        "english": "Workfile",
+        "gujarati": "વર્કફાઇલ"
+      },
+      "D": {
+        "english": "Address bar",
+        "gujarati": "એડ્રેસ બાર"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_169",
+    "questionNumber": 169,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A person who is associated with the starting of business is called _____",
+    "questionGujarati": "જે વ્યિ શરૂઆત સાથે સંકળાયેલ હોય તેને ____ કહેવામાં આવે છે.",
+    "options": {
+      "A": {
+        "english": "merchant",
+        "gujarati": "વેપારી"
+      },
+      "B": {
+        "english": "businessman",
+        "gujarati": "ઉદ્યોગપતિ"
+      },
+      "C": {
+        "english": "sales executive",
+        "gujarati": "વેચાણ પ્રબંધક"
+      },
+      "D": {
+        "english": "entrepreneur",
+        "gujarati": "ઉદ્યોગસાહસિક"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_170",
+    "questionNumber": 170,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "As compared to small scale business, large scale business require _____",
+    "questionGujarati": "નાના વ્યવસાયની તુલનામાં, મોટા પાયેના ધંધામાં _____ ની જરૂર પડતી હોય છે.",
+    "options": {
+      "A": {
+        "english": "less no. of persons",
+        "gujarati": "ઓછા વ્યક્તિ ઓ"
+      },
+      "B": {
+        "english": "more no. of person",
+        "gujarati": "વધુ વ્યક્તિ"
+      },
+      "C": {
+        "english": "small machines and tools",
+        "gujarati": "નાના મશીનો અને સાધનો"
+      },
+      "D": {
+        "english": "less no. of capital",
+        "gujarati": "ઓછી મૂડી"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_171",
+    "questionNumber": 171,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Entrepreneurship is also termed as ____",
+    "questionGujarati": "ઉદ્યોગસાહસિકતાને _____ તરીકે પણ ઓળ છે.",
+    "options": {
+      "A": {
+        "english": "employment seeker",
+        "gujarati": "રોજગાર શોધનારા"
+      },
+      "B": {
+        "english": "self employment",
+        "gujarati": "સ્વરોજગાર"
+      },
+      "C": {
+        "english": "investor",
+        "gujarati": "રોકાણકાર"
+      },
+      "D": {
+        "english": "employer",
+        "gujarati": "કામદાર"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_172",
+    "questionNumber": 172,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In \"SWOT\" analysis, \"S\" stands for______ \"SWOT\" , \"S\"",
+    "questionGujarati": "વિશ્વેષણમાંએટલે ______",
+    "options": {
+      "A": {
+        "english": "Strength",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Service",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Success",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Survey",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_173",
+    "questionNumber": 173,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In an economic growth, role of entrepreneur is to _______",
+    "questionGujarati": "આર્થિક વિકાસમાં, ઉદ્યો ભૂમિકા ________",
+    "options": {
+      "A": {
+        "english": "generate unemployment",
+        "gujarati": "બેરોજગારી પેદા કરવી"
+      },
+      "B": {
+        "english": "stagnate standard of living",
+        "gujarati": "સ્થિર જીવન ધોરણ"
+      },
+      "C": {
+        "english": "unbalance the regional development",
+        "gujarati": "પ્રાદેશિક વિકાસને અસંતુલિત કરવો"
+      },
+      "D": {
+        "english": "improve per capita income",
+        "gujarati": "માથાદીઠ આવકમાં સુધારો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_174",
+    "questionNumber": 174,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In SWOT analysis which pair is helpful? SWOT",
+    "questionGujarati": "વિશ્વેષણમાં કઈ જોડી મદદરૂપ છે",
+    "options": {
+      "A": {
+        "english": "Threats, Weakness",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Threats, Opportunities",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Strengths, Weakness",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Strengths, Opportunities",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_175",
+    "questionNumber": 175,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Money invested in purchasing of raw materials, payment of wages and salarie electricity etc comes under ______",
+    "questionGujarati": "કાચા માલની ખરીદી, વેતન અને પગારની ચુકવણી, ભા વગેરેમાં જે નાણાંનું રોકાણ થાય છે તે _____ હેઠળ આવે છે.",
+    "options": {
+      "A": {
+        "english": "fixed capital",
+        "gujarati": "નિશ્ચિ ત મૂડી"
+      },
+      "B": {
+        "english": "working capital",
+        "gujarati": "કાર્યકારી મૂડી"
+      },
+      "C": {
+        "english": "capital income",
+        "gujarati": "મૂડી આવક"
+      },
+      "D": {
+        "english": "long term capital",
+        "gujarati": "લાંબા ગાળાની મૂડી"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_176",
+    "questionNumber": 176,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "MSME stands for MSME",
+    "questionGujarati": "એટલે",
+    "options": {
+      "A": {
+        "english": "Micro, Small and Medium Enterprises",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Minor, Small and Medium Enterprises",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Macro, Small and Medium Enterprises",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Micro, Scale and Medium Enterprises",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_177",
+    "questionNumber": 177,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Paid form of ideas, goods and services are called ____",
+    "questionGujarati": "વિચારો, માલ અને સેવાઓ સ્વરૂપને _____ કહેવામાં આવે છે",
+    "options": {
+      "A": {
+        "english": "goodwill",
+        "gujarati": "શુભેચ્છા"
+      },
+      "B": {
+        "english": "advertisement",
+        "gujarati": "જાહેરાત"
+      },
+      "C": {
+        "english": "publicity",
+        "gujarati": "પ્રચાર"
+      },
+      "D": {
+        "english": "public relation",
+        "gujarati": "જનસંપર્ક"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_178",
+    "questionNumber": 178,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The enterprises engaged in the production of goods is known as ______",
+    "questionGujarati": "માલના રોકાયેલા એન્ટરપ્રાઇઝને _____ તરીકે ઓળખવામાં આવે છે",
+    "options": {
+      "A": {
+        "english": "service enterprises",
+        "gujarati": "સર્વિસ એન્ટરપ્રાઇઝ"
+      },
+      "B": {
+        "english": "macro enterprises",
+        "gujarati": "મેક્રો એન્ટરપ્રાઇઝ"
+      },
+      "C": {
+        "english": "manufacturing enterprise",
+        "gujarati": "ઉત્પાદન એન્ટરપ્રાઇઝ"
+      },
+      "D": {
+        "english": "micro enterprises",
+        "gujarati": "માઇક્રો એન્ટરપ્રાઇઝ"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_179",
+    "questionNumber": 179,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The expansion of GDP is _____ GDP",
+    "questionGujarati": "નું વિસ્તરણ ______",
+    "options": {
+      "A": {
+        "english": "Giant Domestic Product",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Gross Domestic Product",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Grand Demand Product",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Godown Demand Product",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_180",
+    "questionNumber": 180,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The expansion of SIDO is ____ SIDO",
+    "questionGujarati": "નું વિસ્તરણ _____",
+    "options": {
+      "A": {
+        "english": "Standard Industry Development Organization",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Small Investment Development Organization",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Small Industries Development Organization",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Small Income Development Organization",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_181",
+    "questionNumber": 181,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What approach is used to gain access to foreign markets and quickly promote organizations interest?",
+    "questionGujarati": "વિદેશી બજારોમાં પ્રવેશ મેળવવા અને સંસ્થાઓના હિતને ઝડપથી પ્રો આપવા માટે કયા અભિગમનો ઉપયોગ કરવામાં આવે છે?",
+    "options": {
+      "A": {
+        "english": "Joint venture",
+        "gujarati": "સંયુક્ત સાહસ"
+      },
+      "B": {
+        "english": "Technology transfer",
+        "gujarati": "ટેકનોલોજી સ્થાનાંતરણ"
+      },
+      "C": {
+        "english": "Licensing",
+        "gujarati": "લાઇસન્સ લેવું"
+      },
+      "D": {
+        "english": "Collaboration",
+        "gujarati": "સહયોગ"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_182",
+    "questionNumber": 182,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a correct channel through which marketers can reach customers?",
+    "questionGujarati": "ચેનલ છે કે જેના દ્વારા નિર્માતાઓ ગ્રાહકો સુધી પહોંચી શકે?",
+    "options": {
+      "A": {
+        "english": "Manufacturer →Retailer→ Customer",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Manufacture →Retailer→ Wholesaler→ Customer",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Manufacturer →Customer →Retailer",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Manufacturer → Retailer →Customer → Wholesaler",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_183",
+    "questionNumber": 183,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "A _____person is someone who works for a person/organization and gets paid",
+    "questionGujarati": "_____ વ્યક્તિ એવી વ્યક્તિ છે જે વ્યક્તિ /સંસ્થા માટે કામ કરે છે અને તે કામ માટે ચૂકવણી કરે",
+    "options": {
+      "A": {
+        "english": "Self Employed",
+        "gujarati": "સ્વ રોજગારી"
+      },
+      "B": {
+        "english": "Wage employed",
+        "gujarati": "મજૂરી કામ કરે છે"
+      },
+      "C": {
+        "english": "Entrepreneur",
+        "gujarati": "ઉદ્યોગસાહસિક"
+      },
+      "D": {
+        "english": "None of the above",
+        "gujarati": "ઉપર્યુક્તમાંથી કોઈ નહિ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_184",
+    "questionNumber": 184,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Best way to identify customers needs is ____",
+    "questionGujarati": "ગ્રાહકોની જરૂરિયાતોને ઓળખવાની છે.",
+    "options": {
+      "A": {
+        "english": "By observation and Message",
+        "gujarati": "અવલોકન અને સંદેશ દ્વારા"
+      },
+      "B": {
+        "english": "By talking to them and survey",
+        "gujarati": "તેમની સાથે વાત કરીને સર્વે કર્યો હતો"
+      },
+      "C": {
+        "english": "Through 3rd person 3",
+        "gujarati": "જી વ્યક્તિ દ્વારા"
+      },
+      "D": {
+        "english": "By advertising on newspaper",
+        "gujarati": "અખબાર પર જાહેરાત દ્વારા"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_185",
+    "questionNumber": 185,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The 4Ps of a good sales pitch are: promise, picture, pitch and _____ : promise, picture, pitch",
+    "questionGujarati": "સારી વેચાણ છેઅને _____",
+    "options": {
+      "A": {
+        "english": "Public",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Price",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Product",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Proof",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_186",
+    "questionNumber": 186,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is the full form of GST? GST",
+    "questionGujarati": "નું પૂર્ણ સ્વરૂપ શું છે?",
+    "options": {
+      "A": {
+        "english": "Great Sales Tax",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Good and Sales Tax",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Great Service Tax",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Goods and Service Tax",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_187",
+    "questionNumber": 187,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What does 'A' in SMART stand for? SMART 'A'",
+    "questionGujarati": "માંનો અર્થ શું છે?",
+    "options": {
+      "A": {
+        "english": "Awareness",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Achievable",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Action",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Ambitious",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_188",
+    "questionNumber": 188,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Probing questions helps you ____",
+    "questionGujarati": "પ્રશ્નોની તપાસ તમને મદદ કરે છે ____",
+    "options": {
+      "A": {
+        "english": "To learn customer's pain point",
+        "gujarati": "ગ્રાહકના પીડા બિંદુ જાણવા માટે"
+      },
+      "B": {
+        "english": "To identify customer's specific needs",
+        "gujarati": "ગ્રાહકની ચોક્કસ જરૂરિયાતોને ઓળખવા માટે"
+      },
+      "C": {
+        "english": "Building trust so you can receive honest feedback.",
+        "gujarati": "વિશ્વાસ બનાવો જેથી તમે પ્રમાણિક પ્રતિસાદ મેળવી શકો."
+      },
+      "D": {
+        "english": "To introduce yourself well to the customer.",
+        "gujarati": "ગ્રાહકને તમારો સારી રીતે પરિચય કરાવવા માટે."
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_189",
+    "questionNumber": 189,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "It is best to ask ____ questions when asking questions.",
+    "questionGujarati": "પ્રશ્નો પૂછતી વખતે ____ પ્ર છે.",
+    "options": {
+      "A": {
+        "english": "Personal",
+        "gujarati": "અંગત"
+      },
+      "B": {
+        "english": "Sensitive",
+        "gujarati": "સંવેદનશીલ"
+      },
+      "C": {
+        "english": "Rude",
+        "gujarati": "અસંસ્કારી"
+      },
+      "D": {
+        "english": "Open and close ended",
+        "gujarati": "ખોલો અને બંધ સમાપ્ત"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_190",
+    "questionNumber": 190,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Based on the information that you get through probing, you will be in a better make ___",
+    "questionGujarati": "તમે ચકાસણી દ્વારા મેળવેલ માહિતીના આધારે, તમે_____ બનાવવા માટે વધુ સારી",
+    "options": {
+      "A": {
+        "english": "No Progress",
+        "gujarati": "કોઈ પ્રગતિ નથી"
+      },
+      "B": {
+        "english": "Build friendship",
+        "gujarati": "મિત્રતા કેળવો"
+      },
+      "C": {
+        "english": "Effective problem solving",
+        "gujarati": "અસરકારક સમસ્યાનું નિરાકરણ"
+      },
+      "D": {
+        "english": "Proper product suggestions",
+        "gujarati": "યોગ્ય ઉત્પાદન સૂચનો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_191",
+    "questionNumber": 191,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of the following should be avoided during probing?",
+    "questionGujarati": "તપાસ દરમિયાન નીચે ટાળવું જોઈએ?",
+    "options": {
+      "A": {
+        "english": "Listening carefully",
+        "gujarati": "ધ્યાનથી સાંભળવું"
+      },
+      "B": {
+        "english": "Repeating",
+        "gujarati": "પુનરાવર્તન"
+      },
+      "C": {
+        "english": "Summarizing",
+        "gujarati": "સારાંશ"
+      },
+      "D": {
+        "english": "Interrupting the customer",
+        "gujarati": "ગ્રાહકને ખલેલ પહોંચાડવી"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_192",
+    "questionNumber": 192,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "It is also important to pay attention to customer's _____when probing.",
+    "questionGujarati": "ચકાસણી ગ્રાહકના ______ પર ધ્યાન આપવું પણ મહત્વપૂર્ણ છે.",
+    "options": {
+      "A": {
+        "english": "Friends",
+        "gujarati": "મિત્રો"
+      },
+      "B": {
+        "english": "Body language",
+        "gujarati": "શરીરની ભાષા"
+      },
+      "C": {
+        "english": "Dreams",
+        "gujarati": "સપનાઓ"
+      },
+      "D": {
+        "english": "Personal needs",
+        "gujarati": "વ્યક્તિ ગત જરૂરિયાતો"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_193",
+    "questionNumber": 193,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Feedback helps to ____",
+    "questionGujarati": "પ્રતિસાદ ____ ને મદદ કરે છે.",
+    "options": {
+      "A": {
+        "english": "Improve the service",
+        "gujarati": "સેવામાં સુધારો"
+      },
+      "B": {
+        "english": "Modify the process or system",
+        "gujarati": "પ્રક્રિયા અથવા સિસ્ટમમાં ફેરફાર કરો"
+      },
+      "C": {
+        "english": "Meet customer satisfaction better",
+        "gujarati": "ગ્રાહક સંતોષને વધુ સારી રીતે મળો"
+      },
+      "D": {
+        "english": "All of the above",
+        "gujarati": "ઉપરોક્ત તમામ"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_194",
+    "questionNumber": 194,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What actions should be taken after getting to know customer suggestions/pro",
+    "questionGujarati": "ગ્રાહકના સૂચનો/સમસ્યાઓ જાણ્યા પછી શું પગલાં લેવા જોઈએ?",
+    "options": {
+      "A": {
+        "english": "Ask, Followup",
+        "gujarati": "પૂછો, ફોલોઅપ કરો"
+      },
+      "B": {
+        "english": "Ask, Solve",
+        "gujarati": "પૂછો,ઉકેલો"
+      },
+      "C": {
+        "english": "Ask, Act, Categorize",
+        "gujarati": "પૂછો, કાર્ય કરો, વર્ગીકૃત કરો"
+      },
+      "D": {
+        "english": "Ask, Categorize, Act, Followup",
+        "gujarati": "પૂછો, વર્ગીકૃત કરો, કાર્ય કરો, અનુસરો"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_195",
+    "questionNumber": 195,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "For handling customer grievances, LEARN technique is ______ ______ LEARN",
+    "questionGujarati": "ગ્રાહકની ફરિયાદોટેકનિક છે:",
+    "options": {
+      "A": {
+        "english": "Listen, Expert, Admit, React, Now",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Listen, Empathise, Accept, React, Now",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Listen, Example, Apologize, Receive, Now",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Listen, Empathise, Apologize, React, Now",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_196",
+    "questionNumber": 196,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "The 4 stages of getting customers are ____",
+    "questionGujarati": "ગ્રાહકો મેળવવાના 4 તબક્કા છે ____",
+    "options": {
+      "A": {
+        "english": "Attention, Retention, Satisfaction, Loyalty",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Acquisition, Retention, Satisfaction, Loyalty",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Attention, Retention, Sales, Loyalty",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Acquisition, Remember, Satisfaction, Loyalty",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_197",
+    "questionNumber": 197,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is the meaning of an entry level job?",
+    "questionGujarati": "એન્ટ્રી લેવલની નોકરીનો અર્થ શું છે?",
+    "options": {
+      "A": {
+        "english": "It helps to enter the office",
+        "gujarati": "તે ઓફિસમાં પ્રવેશવામાં મદદ કરે છે"
+      },
+      "B": {
+        "english": "It is a starting or junior level job",
+        "gujarati": "તે પ્રારંભિક અથવા જુનિયર સ્તરની નોકરી છે"
+      },
+      "C": {
+        "english": "Security guard",
+        "gujarati": "પહેરેદાર"
+      },
+      "D": {
+        "english": "Junior interior designer",
+        "gujarati": "જુનિયર ઇન્ટિરિયર ડિઝાઇનર"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_198",
+    "questionNumber": 198,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of the following websites are not popular for finding jobs?",
+    "questionGujarati": "નીચેનામાંથી નોકરી શોધવા માટે લોકપ્રિય નથી?",
+    "options": {
+      "A": {
+        "english": "Sheroes.com",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Naukri.com",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Twitter.com",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "LinkedIn.com",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_199",
+    "questionNumber": 199,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What does 'M' stand for in SMART goal? SMART 'M'",
+    "questionGujarati": "ધ્યેયમાંનો અર્થ શું છે?",
+    "options": {
+      "A": {
+        "english": "Manageable",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Meaningful",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Measurable",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Memorable",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_200",
+    "questionNumber": 200,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Information like date of birth, permanent address form a part of one's ___ in th",
+    "questionGujarati": "જન્મતારીખ, કાયમી સરનામું જેવી માહિતી બાયોડેટામાં વ્યક્તિ ના ____ નો એક ભાગ બનાવે",
+    "options": {
+      "A": {
+        "english": "Achievements",
+        "gujarati": "સિદ્ધિ ઓ"
+      },
+      "B": {
+        "english": "Personal details",
+        "gujarati": "અંગત વિગતો"
+      },
+      "C": {
+        "english": "Qualifications",
+        "gujarati": "લાયકાત"
+      },
+      "D": {
+        "english": "Career objectives",
+        "gujarati": "કારકિર્દી હેતુઓ"
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_201",
+    "questionNumber": 201,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "NAPS Stands for _______ NAPS",
+    "questionGujarati": "નો અર્થ છે _______",
+    "options": {
+      "A": {
+        "english": "National Apprenticeship Promotion Scheme",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Non Apprenticeship Promotion Scheme",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "National Advertising Promotion Scheme",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "National Appointment Promoting Scheme",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_202",
+    "questionNumber": 202,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "In face to face communication, body language accounts for _______",
+    "questionGujarati": "સામસામે વા માટે, બોડી લેંગ્વેજ માટે _____ જવાબદાર છે",
+    "options": {
+      "A": {
+        "english": "100%",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "55%",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "7%",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "38%",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "B",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_203",
+    "questionNumber": 203,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Fill in the blank with correct word. \"They _____ good friends\" \"They _____ good friends\"",
+    "questionGujarati": "સાચા શબ્દથી ખાલી",
+    "options": {
+      "A": {
+        "english": "is",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "am",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "are",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "was",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_204",
+    "questionNumber": 204,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is NOT a conjunction?",
+    "questionGujarati": "કયો કંજંક્શન નથી?",
+    "options": {
+      "A": {
+        "english": "Or",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "And",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "But",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "On",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_205",
+    "questionNumber": 205,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is mindfulness?",
+    "questionGujarati": "માઇન્ડફુલનેસ શું છે?",
+    "options": {
+      "A": {
+        "english": "It is about sharpening your brain.",
+        "gujarati": "તે તમારા મગજને તીક્ષ્ણ બનાવવા વિશે છે."
+      },
+      "B": {
+        "english": "It is the technique of not minding anything.",
+        "gujarati": "તે કંઈપણ વાંધો ન કરવાની તકનીક છે."
+      },
+      "C": {
+        "english": "It is the word used to describe people who are full of thoughts.",
+        "gujarati": "તે એવા લોકોનું વર્ણન કરવા માટે વપરાતો શબ્દ છે જેઓ વિચારોથી ભરેલા છે."
+      },
+      "D": {
+        "english": "It is the ability to be fully present in a moment.",
+        "gujarati": "તે એક ક્ષણમાં સંપૂર્ણ રીતે હાજર રહેવાની ક્ષમતા છે."
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_206",
+    "questionNumber": 206,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which investment is considered for deciding the status of manufacturing ente",
+    "questionGujarati": "ઉત્પાદન ઉદ્યોગોની સ્થિતિ નક્કી કરવા માટે કયા રોકાણને ધ્યાનમાં લેવામાં આવે છે?",
+    "options": {
+      "A": {
+        "english": "Salary of employees",
+        "gujarati": "કર્મચારીઓનો પગાર"
+      },
+      "B": {
+        "english": "Building and land",
+        "gujarati": "મકાન અને જમીન"
+      },
+      "C": {
+        "english": "Working capital",
+        "gujarati": "કાર્યકારી મૂડી"
+      },
+      "D": {
+        "english": "Plant and machinery",
+        "gujarati": "પ્લાન્ટ અને મશીનરી"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_207",
+    "questionNumber": 207,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "You have greeted the customer. Choose which of the following statements you complete the greeting.",
+    "questionGujarati": "તમે ગ્રાહકને શુભેચ્છા પાઠવી છે. શુભેચ્છા પૂર્ણ કરવા માટે તમારે નીચે વિધાનોનો ઉપયોગ કરવો જોઈએ તે પસંદ કરો",
+    "options": {
+      "A": {
+        "english": "What do you want?",
+        "gujarati": "તને શું જોઈએ છે?"
+      },
+      "B": {
+        "english": "Why have you come?",
+        "gujarati": "કેમ આવ્યા છો?"
+      },
+      "C": {
+        "english": "Can you come later",
+        "gujarati": "તમે પછી આવી શકો છો"
+      },
+      "D": {
+        "english": "How may I help you?",
+        "gujarati": "હું તમોને કેવી રીતે મદદ કરી શકું છું?"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_208",
+    "questionNumber": 208,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Intrinsic motivation is _________",
+    "questionGujarati": "આંતરિક પ્રેરણા _____ છે.",
+    "options": {
+      "A": {
+        "english": "to gain social acceptance",
+        "gujarati": "સામાજિક સ્વીકૃતિ મેળવવા માટે"
+      },
+      "B": {
+        "english": "short lived",
+        "gujarati": "ટૂંકા જીવન માટે"
+      },
+      "C": {
+        "english": "long lasting",
+        "gujarati": "લાંબા સમય સુધી ચાલે"
+      },
+      "D": {
+        "english": "for money or reward",
+        "gujarati": "પૈસા અથવા ઇનામ માટે"
+      }
+    },
+    "correctAnswer": "C",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_209",
+    "questionNumber": 209,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Rahul enjoys____with his pet dog.",
+    "questionGujarati": "રાહુલ તેના પાલતુ કૂતરા સાથે____નો આનંદ માણી",
+    "options": {
+      "A": {
+        "english": "playing",
+        "gujarati": "રમતાં"
+      },
+      "B": {
+        "english": "doing",
+        "gujarati": "કરી રહ્યા છીએ"
+      },
+      "C": {
+        "english": "washing",
+        "gujarati": "ધોવા"
+      },
+      "D": {
+        "english": "writing",
+        "gujarati": "લેખન"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_210",
+    "questionNumber": 210,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of these is the full form of SWOT? SWOT",
+    "questionGujarati": "આમાંથી કયુંનું પૂર્ણ સ્વરૂપ છે?",
+    "options": {
+      "A": {
+        "english": "Speak Work Openly Together",
+        "gujarati": ""
+      },
+      "B": {
+        "english": "Special Wellness Organization Theme",
+        "gujarati": ""
+      },
+      "C": {
+        "english": "Strong World Olympic Team",
+        "gujarati": ""
+      },
+      "D": {
+        "english": "Strength Weakness Opportunity Threat",
+        "gujarati": ""
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_211",
+    "questionNumber": 211,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which of the following is not true?",
+    "questionGujarati": "નીચેનામાંથી કયું સાચું નથી?",
+    "options": {
+      "A": {
+        "english": "Ask each customer the same set of questions.",
+        "gujarati": "દરેક ગ્રાહક ને સમાન પ્રશ્નો પૂછો"
+      },
+      "B": {
+        "english": "Only ask relevant questions",
+        "gujarati": "ફક્ત સંબંધિત પ્રશ્નો પૂછો"
+      },
+      "C": {
+        "english": "Ask the questions with a genuine focus on understanding your customer in order to meet their need",
+        "gujarati": "તમારા ગ્રાહકને તેમની જરૂરિયાતો પૂરી કરવા માટે સમજવા પર સાચા ફોકસ સાથે પ્રશ્નો પૂછો"
+      },
+      "D": {
+        "english": "Establish trust by focusing on customer needs and not on your product.",
+        "gujarati": "તમારા ઉત્પાદન પર નહીં પણ ગ્રાહકની જરૂરિયાતો પર ધ્યાન કેન્દ્રિ ત કરીને વિશ્વાસ સ્થાપિત કરો"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_212",
+    "questionNumber": 212,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "What is stress?",
+    "questionGujarati": "તણાવ શું છે?",
+    "options": {
+      "A": {
+        "english": "Feeling of joy",
+        "gujarati": "આનંદની લાગણી"
+      },
+      "B": {
+        "english": "Feeling of surprise",
+        "gujarati": "આશ્ચર્યની લાગણી"
+      },
+      "C": {
+        "english": "Feeling of delight",
+        "gujarati": "આનંદની લાગણી"
+      },
+      "D": {
+        "english": "Feeling of frustration/disappointment",
+        "gujarati": "હતાશા/નિરાશાની લાગણી"
+      }
+    },
+    "correctAnswer": "D",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  },
+  {
+    "questionId": "ES_213",
+    "questionNumber": 213,
+    "trade": "ALL",
+    "trainingYear": "ALL",
+    "subject": "ES",
+    "questionEnglish": "Which one is a \"Don't\" of information security? \"Don't\"",
+    "questionGujarati": "માહિતી સલામતીનુંકયું છે",
+    "options": {
+      "A": {
+        "english": "Disclose password to anyone",
+        "gujarati": "કોઈ પણને પાસવર્ડ જાહેર કરો"
+      },
+      "B": {
+        "english": "Encrypt laptop hard drive and mobile devices",
+        "gujarati": "લેપટોપ હાર્ડ ડ્રાઇવ અને મોબાઇલ ઉપકરણોને એન્ક્રિ પ્ટ કરો"
+      },
+      "C": {
+        "english": "Use hard to guess passwords",
+        "gujarati": "પાસવર્ડોનું અનુમાન લગાવવા માટે સખત ઉપયોગ કરો"
+      },
+      "D": {
+        "english": "Take backup data of your PC periodically",
+        "gujarati": "સમયાંતરે તમારા પીસીનો બેકઅપ ડેટા લો"
+      }
+    },
+    "correctAnswer": "A",
+    "hasFigure": false,
+    "figureFileName": null,
+    "isActive": true,
+    "needsManualReview": false
+  }
+]

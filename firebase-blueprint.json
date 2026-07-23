@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "student": {
+      "title": "Student",
+      "description": "Represents an ITI student registered in the application.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "name": { "type": "string", "description": "Student full name" },
+        "itiName": { "type": "string", "description": "Name of the ITI college" },
+        "mobile": { "type": "string", "description": "10-digit mobile number" },
+        "rollNumber": { "type": "string", "description": "Optional roll or registration number" },
+        "trade": { "type": "string", "description": "Selected trade/vocation" },
+        "year": { "type": "string", "description": "Selected training year" },
+        "passwordHash": { "type": "string", "description": "Secure password hash for identity checks" },
+        "createdAt": { "type": "string", "description": "Account registration timestamp" }
+      },
+      "required": ["uid", "name", "itiName", "mobile", "trade", "year", "passwordHash"]
+    },
+    "quiz_attempt": {
+      "title": "Quiz Attempt",
+      "description": "Represents a completed quiz attempt by a student.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Unique identifier of the attempt" },
+        "studentUid": { "type": "string", "description": "Reference to the student Firebase Auth UID" },
+        "studentName": { "type": "string", "description": "Full name of the student" },
+        "studentMobile": { "type": "string", "description": "Mobile number of the student" },
+        "rollNumber": { "type": "string", "description": "Roll or registration number used for the quiz" },
+        "itiName": { "type": "string", "description": "ITI college of the student" },
+        "trade": { "type": "string", "description": "Trade of the student" },
+        "year": { "type": "string", "description": "Training year of the student" },
+        "subjectId": { "type": "string", "description": "ID of the quiz subject" },
+        "score": { "type": "number", "description": "Number of correct answers" },
+        "total": { "type": "number", "description": "Total number of questions" },
+        "percentage": { "type": "number", "description": "Score percentage" },
+        "passed": { "type": "boolean", "description": "Whether the student passed the quiz" },
+        "completedAt": { "type": "string", "description": "ISO timestamp of quiz completion" }
+      },
+      "required": ["id", "studentUid", "studentName", "studentMobile", "itiName", "trade", "year", "subjectId", "score", "total", "percentage", "passed", "completedAt"]
+    }
+  },
+  "firestore": {
+    "/students/{mobile}": {
+      "schema": "student",
+      "description": "Collection of registered student profiles indexed by mobile number."
+    },
+    "/quiz_attempts/{attemptId}": {
+      "schema": "quiz_attempt",
+      "description": "Collection of completed quiz attempts."
+    }
+  }
+}

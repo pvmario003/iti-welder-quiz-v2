@@ -1,0 +1,6 @@
+{
+  "name": "ITI Gujarati Quiz",
+  "description": "એક આધુનિક અને ઉપયોગી ગુજરાતી ક્વિઝ એપ્લિકેશન જે ITI ના વિદ્યાર્થીઓને Theory, WCS & ED, અને ES વિષયોની તૈયારીમાં મદદ કરે છે.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
